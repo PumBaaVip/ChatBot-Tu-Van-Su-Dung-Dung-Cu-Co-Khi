@@ -1,0 +1,105 @@
+{
+  "raw_root": "C:\\DoAn2_CHATBOT\\data\\raw",
+  "datasets": {
+    "dataset_1": {
+      "dataset_name": "dataset_1",
+      "path": "C:\\DoAn2_CHATBOT\\data\\raw\\dataset_1",
+      "status": "inspected",
+      "format": "object_detection_coco",
+      "coco_files": [
+        "ML_Hardware_Tools_Raw_COCO\\test\\_annotations.coco.json",
+        "ML_Hardware_Tools_Raw_COCO\\train\\_annotations.coco.json",
+        "ML_Hardware_Tools_Raw_COCO\\valid\\_annotations.coco.json"
+      ],
+      "image_files_on_disk": 4633,
+      "annotated_images_count": 4633,
+      "total_instances": 5266,
+      "num_classes": 24,
+      "class_counts": {
+        "Adjustable Wrench": 217,
+        "Allen Key": 223,
+        "Allen Key Set": 217,
+        "Bolt": 223,
+        "Brush": 218,
+        "Claw Hammer": 217,
+        "Cutting Pliers": 217,
+        "Flathead Screwdriver": 220,
+        "Hand Saw": 218,
+        "Knife": 219,
+        "Nail": 220,
+        "Needle-Nose Pliers": 219,
+        "Non Adjustable Wrench": 219,
+        "Nut": 224,
+        "PTFE Thread Seal Tape": 220,
+        "Phillips Screwdriver": 222,
+        "Regular Pliers": 217,
+        "Scissors": 217,
+        "Screw": 219,
+        "Steel Ruler": 219,
+        "Tape Measure": 219,
+        "Utility Cutter": 221,
+        "Vernier Calipers": 222,
+        "Voltage Tester": 219
+      },
+      "conversion_note": "Dataset dạng Object Detection (COCO). Cần chia train/val/test theo ảnh gốc trước khi crop bounding box sang Image Classification để tránh data leakage."
+    },
+    "dataset_2": {
+      "dataset_name": "dataset_2",
+      "path": "C:\\DoAn2_CHATBOT\\data\\raw\\dataset_2",
+      "status": "inspected",
+      "format": "image_classification_folders",
+      "has_predefined_splits": false,
+      "total_valid_images": 7527,
+      "corrupted_images_count": 0,
+      "corrupted_samples": [],
+      "num_classes": 8,
+      "class_counts": {
+        "Gasoline Can": 246,
+        "Hammer": 1826,
+        "Pebbels": 629,
+        "Rope": 335,
+        "Screw Driver": 1969,
+        "Toolbox": 482,
+        "Wrench": 1643,
+        "pliers": 397
+      },
+      "imbalance_ratio": 8.0
+    },
+    "dataset_3": {
+      "dataset_name": "dataset_3",
+      "path": "C:\\DoAn2_CHATBOT\\data\\raw\\dataset_3",
+      "status": "inspected",
+      "format": "object_detection_parquet",
+      "parquet_files": [
+        "train-00000-of-00004.parquet",
+        "train-00001-of-00004.parquet",
+        "train-00002-of-00004.parquet",
+        "train-00003-of-00004.parquet",
+        "valid-00000-of-00001.parquet"
+      ],
+      "annotated_images_count": 7458,
+      "total_instances": 28472,
+      "num_classes": 17,
+      "class_counts": {
+        "Adjustable spanner": 3452,
+        "Backsaw": 211,
+        "Calipers": 483,
+        "Cutting pliers": 705,
+        "Drill": 165,
+        "Gas wrench": 1188,
+        "Gun": 65,
+        "Hammer": 3464,
+        "Hand": 541,
+        "Handsaw": 157,
+        "Needle-nose pliers": 1467,
+        "Pliers": 1360,
+        "Ratchet": 1376,
+        "Screwdriver": 8308,
+        "Tape measure": 563,
+        "Utility knife": 512,
+        "Wrench": 4455
+      },
+      "conversion_note": "Dataset dạng Object Detection lưu trong Parquet (<Class>_bboxes). Cần chia train/val/test theo ảnh gốc trước khi crop bounding box sang Image Classification và lọc bỏ nhãn không phải dụng cụ (như 'Hand') để tránh data leakage."
+    }
+  }
+}

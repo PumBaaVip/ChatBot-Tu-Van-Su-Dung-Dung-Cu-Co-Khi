@@ -1,0 +1,974 @@
+{
+  "adjustable_wrench": {
+    "cong_dung": {
+      "text": "Mỏ lết (Cờ lê điều chỉnh) (Adjustable Wrench): Cờ-lê có hàm di động điều chỉnh độ mở bằng con lăn, linh hoạt nhiều cỡ bu-lông. Công dụng chính: Tháo lắp nhiều kích thước bu-lông, đai ốc đầu lục giác hoặc ống thủy lực có tải siết vừa phải.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080, HSE PUWER)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Mỏ lết (Cờ lê điều chỉnh) (Adjustable Wrench): Cờ-lê có hàm di động điều chỉnh độ mở bằng con lăn, linh hoạt nhiều cỡ bu-lông. Lưu ý tránh các sai lầm phổ biến: Không siết chặt con lăn khiến trượt hàm làm tròn cạnh bu-lông; dùng mỏ lết cho ốc rỉ sét kẹt cứng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080, HSE PUWER)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Mỏ lết (Cờ lê điều chỉnh): Vặn con lăn để hai má hàm kẹp sát chặt mặt bu-lông; đặt chiều sao cho lực kéo tác dụng về phía hàm cố định (fixed jaw) và kéo về phía người.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080, HSE PUWER)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Mỏ lết (Cờ lê điều chỉnh): Vệ sinh rãnh ren con lăn, tra một lớp dầu nhẹ lên trục vít điều chỉnh và cất nơi khô ráo.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080, HSE PUWER)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Mỏ lết (Cờ lê điều chỉnh): Không nối ống thép tăng đòn, không dùng búa gõ vào thân mỏ lết, không kéo ngược phía hàm di động dễ trượt tay. Trang bị bảo hộ khuyến nghị: Kính bảo hộ ANSI Z87.1, găng tay cơ khí vừa tay. (Tránh lỗi: Không siết chặt con lăn khiến trượt hàm làm tròn cạnh bu-lông; dùng mỏ lết cho ốc rỉ sét kẹt cứng.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080, HSE PUWER)"
+    }
+  },
+  "non_adjustable_wrench": {
+    "cong_dung": {
+      "text": "Cờ lê cố định (Non Adjustable Wrench): Cờ-lê kích thước cố định (miệng hoặc vòng) cho độ khít cao và truyền lực lớn. Công dụng chính: Siết và mở bu-lông, đai ốc kích thước chuẩn, đặc biệt khi bu-lông bị rỉ sét kẹt cứng hoặc cần mô-men xoắn lớn.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Cờ lê cố định (Non Adjustable Wrench): Cờ-lê kích thước cố định (miệng hoặc vòng) cho độ khít cao và truyền lực lớn. Lưu ý tránh các sai lầm phổ biến: Chọn sai cỡ hệ mét/hệ inch gây trượt và tòe cạnh đai ốc.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Cờ lê cố định: Chọn đúng size (ví dụ 10mm, 14mm, 17mm) ôm sát hoàn toàn cạnh ốc; ưu tiên đầu vòng khi ốc kẹt cứng; kéo đều về phía người.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Cờ lê cố định: Lau sạch dầu mỡ sau khi dùng, kiểm tra miệng cờ-lê xem có nứt hoặc há rộng bất thường không.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Cờ lê cố định: Tuyệt đối không nối thêm ống thép kéo dài cán và không đóng búa lên cờ-lê thường (chỉ dùng cờ-lê đóng chuyên dụng). Trang bị bảo hộ khuyến nghị: Kính bảo hộ chống văng mảnh, găng tay bảo hộ. (Tránh lỗi: Chọn sai cỡ hệ mét/hệ inch gây trượt và tòe cạnh đai ốc.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (OSHA 3080)"
+    }
+  },
+  "wrench_general": {
+    "cong_dung": {
+      "text": "Cờ lê (Wrench): Nhóm cờ-lê cơ khí cầm tay dùng siết mở đai ốc và bu-lông. Công dụng chính: Cung cấp lực mô-men xoắn để lắp xiết hoặc tháo rời bu-lông, đai ốc trong sửa chữa cơ khí.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Cờ lê (Wrench): Nhóm cờ-lê cơ khí cầm tay dùng siết mở đai ốc và bu-lông. Lưu ý tránh các sai lầm phổ biến: Dùng cờ-lê sai kích cỡ hoặc kê chêm giấy/mảnh kim loại vào ngàm.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Cờ lê: Kiểm tra đúng kích thước ngàm trước khi đặt vào đai ốc; giữ thân cờ-lê vuông góc trục ốc và kéo tay về phía người.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Cờ lê: Lau khô chống rỉ sau ca làm việc, treo gọn trên bảng dụng cụ hoặc xếp theo thứ tự kích thước.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Cờ lê: Không đẩy mạnh cờ-lê khi đang đứng mất thăng bằng; loại bỏ cờ-lê bị cong thân hoặc mẻ ngàm. Trang bị bảo hộ khuyến nghị: Kính bảo hộ và găng tay chống trượt. (Tránh lỗi: Dùng cờ-lê sai kích cỡ hoặc kê chêm giấy/mảnh kim loại vào ngàm.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md"
+    }
+  },
+  "gas_wrench": {
+    "cong_dung": {
+      "text": "Cờ lê ống / Cờ lê vặn van gas (Gas wrench): Cờ-lê chuyên dụng kẹp ống tròn, khớp nối ren ống và van bình/đường ống gas. Công dụng chính: Vặn giữ ống kim loại tròn, co nối ren ống dẫn nước hoặc van khóa gas trong lắp đặt đường ống.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md & OSHA 3080"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Cờ lê ống / Cờ lê vặn van gas (Gas wrench): Cờ-lê chuyên dụng kẹp ống tròn, khớp nối ren ống và van bình/đường ống gas. Lưu ý tránh các sai lầm phổ biến: Dùng kìm ống ép quá mạnh làm móp ống đồng/nhôm mỏng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md & OSHA 3080"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Cờ lê ống / Cờ lê vặn van gas: Đặt ngàm kẹp đúng hướng răng cắn theo chiều siết/mở của ống, đảm bảo hai điểm tiếp xúc ôm chắc thân ống.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md & OSHA 3080"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Cờ lê ống / Cờ lê vặn van gas: Làm sạch răng kẹp khỏi bùn đất và cặn dầu, bôi trơn chốt điều chỉnh định kỳ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md & OSHA 3080"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Cờ lê ống / Cờ lê vặn van gas: Với khu vực có khí gas dễ cháy, cần khóa van tổng, kiểm tra rò rỉ và dùng dụng cụ chống phát tia lửa (non-sparking) khi có yêu cầu. Trang bị bảo hộ khuyến nghị: Kính bảo hộ, găng tay da chịu lực. (Tránh lỗi: Dùng kìm ống ép quá mạnh làm móp ống đồng/nhôm mỏng.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md & OSHA 3080"
+    }
+  },
+  "ratchet": {
+    "cong_dung": {
+      "text": "Cần siết tự động (Cần lắc / Tay vặn cóc) (Ratchet): Tay vặn cơ cấu bánh cóc đảo chiều nhanh kết hợp với đầu khẩu (socket). Công dụng chính: Tháo lắp nhanh bu-lông/đai ốc ở không gian hẹp mà không cần nhấc tay vặn ra khỏi đầu ốc.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 6789, OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Cần siết tự động (Cần lắc / Tay vặn cóc) (Ratchet): Tay vặn cơ cấu bánh cóc đảo chiều nhanh kết hợp với đầu khẩu (socket). Lưu ý tránh các sai lầm phổ biến: Đặt nghiêng đầu khẩu khi siết làm trượt méo đầu bu-lông.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 6789, OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Cần siết tự động (Cần lắc / Tay vặn cóc): Gắn chặt đầu khẩu đúng cỡ vào chốt vuông, gạt lẫy đảo chiều (trái/phải), giữ thẳng đầu khẩu và kéo đều tay.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 6789, OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Cần siết tự động (Cần lắc / Tay vặn cóc): Nhỏ dầu bôi trơn mỏng vào cơ cấu bánh răng bên trong khi quay sượng, không ngâm rửa dung môi tẩy hết mỡ bánh cóc.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 6789, OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Cần siết tự động (Cần lắc / Tay vặn cóc): Không dùng tay vặn cóc để phá ốc rỉ sét quá nặng (hãy dùng thanh phá T-bar/breaker bar trước để tránh vỡ bánh cóc và văng tay). Trang bị bảo hộ khuyến nghị: Kính bảo hộ, găng tay cơ khí. (Tránh lỗi: Đặt nghiêng đầu khẩu khi siết làm trượt méo đầu bu-lông.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 6789, OSHA 3080)"
+    }
+  },
+  "allen_key": {
+    "cong_dung": {
+      "text": "Lục giác đơn (Allen Key): Thanh thép lục giác chữ L dùng vặn vít chìm đầu lục giác (socket head cap screw). Công dụng chính: Siết và tháo vít lục giác chìm trên máy móc, đồ gá, xe cộ và thiết bị công nghiệp theo chuẩn ISO 2936 / DIN 911.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Lục giác đơn (Allen Key): Thanh thép lục giác chữ L dùng vặn vít chìm đầu lục giác (socket head cap screw). Lưu ý tránh các sai lầm phổ biến: Cắm nông hoặc nghiêng thanh lục giác làm tròn cạnh lỗ ốc chìm.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Lục giác đơn: Làm sạch bụi trong lỗ ốc, cắm hết chiều sâu phần đầu lục giác vuông góc hoàn toàn với mặt vít trước khi xoay.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Lục giác đơn: Kiểm tra đầu cạnh lục giác có bị mòn vẹt hay xoắn không; lau dầu mỏng chống gỉ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Lục giác đơn: Không dùng đầu bi (ball-end) để siết lực mạnh hoặc phá ốc kẹt vì cổ đầu bi dễ gãy văng vào mắt. Trang bị bảo hộ khuyến nghị: Kính bảo hộ ANSI Z87.1. (Tránh lỗi: Cắm nông hoặc nghiêng thanh lục giác làm tròn cạnh lỗ ốc chìm.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    }
+  },
+  "allen_key_set": {
+    "cong_dung": {
+      "text": "Bộ khóa lục giác (Allen Key Set): Bộ khóa lục giác đầy đủ các cỡ hệ mét (mm) hoặc hệ inch kèm giá gài. Công dụng chính: Đáp ứng đa dạng kích thước vít lục giác chìm (ví dụ 1.5mm–10mm hoặc 1/16\"–3/8\") trong lắp ráp và bảo trì.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Bộ khóa lục giác (Allen Key Set): Bộ khóa lục giác đầy đủ các cỡ hệ mét (mm) hoặc hệ inch kèm giá gài. Lưu ý tránh các sai lầm phổ biến: Nhầm lẫn cỡ hệ inch và hệ mét (ví dụ 4mm vs 5/32\") gây hỏng đầu ốc.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Bộ khóa lục giác: Thử đúng cỡ lục giác khít hoàn toàn không có độ rơ trước khi xoay lực; giữ gọn các thanh còn lại vào giá đỡ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Bộ khóa lục giác: Cắm lại từng thanh đúng khe kích thước trên giá nhựa/kim loại ngay sau khi dùng để tránh thất lạc cỡ nhỏ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Bộ khóa lục giác: Không dùng kìm kẹp hoặc ống nối dài lên thanh lục giác nhỏ vì thép cứng có thể gãy giòn đột ngột. Trang bị bảo hộ khuyến nghị: Kính bảo hộ. (Tránh lỗi: Nhầm lẫn cỡ hệ inch và hệ mét (ví dụ 4mm vs 5/32\") gây hỏng đầu ốc.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "01_co_le_mo_let_luc_giac_tay_van_coc.md (ISO 2936 / DIN 911)"
+    }
+  },
+  "cutting_pliers": {
+    "cong_dung": {
+      "text": "Kìm cắt (Cutting Pliers): Kìm có lưỡi vát sắc chuyên cắt dây điện đồng, dây kẽm và chân linh kiện. Công dụng chính: Cắt dây dẫn điện, dây thép mềm/trung bình, dây rút nhựa và cắt sát đầu dây thép.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080, NIOSH 2004-164)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Kìm cắt (Cutting Pliers): Kìm có lưỡi vát sắc chuyên cắt dây điện đồng, dây kẽm và chân linh kiện. Lưu ý tránh các sai lầm phổ biến: Cắt dây thép cứng bằng kìm cắt điện tử gây mẻ lưỡi.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080, NIOSH 2004-164)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Kìm cắt: Đưa dây cần cắt vào sát phần gốc lưỡi gần trục xoay (khớp pivot) để tận dụng đòn bẩy và giảm lực bóp.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080, NIOSH 2004-164)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Kìm cắt: Không cắt thép lò xo quá cứng nếu kìm chỉ định cho dây đồng/thép mềm; tra dầu khớp xoay định kỳ.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080, NIOSH 2004-164)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Kìm cắt: Luôn cắt vuông góc, giữ hoặc che đầu dây thừa để đoạn dây cắt không bắn vào mắt; kiểm tra vỏ cách điện trước khi chạm mạch. Trang bị bảo hộ khuyến nghị: Kính bảo hộ bắt buộc, găng tay cách điện nếu thao tác điện. (Tránh lỗi: Cắt dây thép cứng bằng kìm cắt điện tử gây mẻ lưỡi.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080, NIOSH 2004-164)"
+    }
+  },
+  "needle_nose_pliers": {
+    "cong_dung": {
+      "text": "Kìm mỏ nhọn (Needle-Nose Pliers): Kìm mũi thuôn dài giúp tiếp cận khe hẹp, uốn khoen dây và giữ chi tiết nhỏ. Công dụng chính: Gắp linh kiện nhỏ trong hốc máy, uốn dây điện, giữ phe gài hoặc thao tác tinh trong bảng mạch.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Kìm mỏ nhọn (Needle-Nose Pliers): Kìm mũi thuôn dài giúp tiếp cận khe hẹp, uốn khoen dây và giữ chi tiết nhỏ. Lưu ý tránh các sai lầm phổ biến: Xoắn vặn mạnh làm lệch hai má mũi kìm không còn khít.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Kìm mỏ nhọn: Chỉ bóp kẹp giữ và uốn dây vừa lực bằng mũi; dùng phần gần khớp xoay khi cần xoắn hoặc cắt dây mảnh.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Kìm mỏ nhọn: Lau sạch bụi kim loại ở rãnh răng mũi kìm, không để rơi cong mũi kìm.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Kìm mỏ nhọn: Không dùng mũi nhọn để bẩy vật nặng hoặc vặn siết đai ốc kẹt cứng vì mũi dễ cong lệch hoặc gãy văng. Trang bị bảo hộ khuyến nghị: Kính bảo hộ. (Tránh lỗi: Xoắn vặn mạnh làm lệch hai má mũi kìm không còn khít.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164)"
+    }
+  },
+  "regular_pliers": {
+    "cong_dung": {
+      "text": "Kìm bằng (Kìm thường / Kìm điện) (Regular Pliers): Kìm đa năng có hàm kẹp răng cưa phẳng, khe kẹp tròn và lưỡi cắt cạnh. Công dụng chính: Kẹp giữ chi tiết, xoắn nối dây dẫn điện, kéo rút chốt chẻ và cắt dây thông dụng.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164, OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Kìm bằng (Kìm thường / Kìm điện) (Regular Pliers): Kìm đa năng có hàm kẹp răng cưa phẳng, khe kẹp tròn và lưỡi cắt cạnh. Lưu ý tránh các sai lầm phổ biến: Dùng kìm thay thế búa đóng hoặc vặn siết bu-lông.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164, OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Kìm bằng (Kìm thường / Kìm điện): Đặt vật kẹp giữa phần răng hàm kẹp vuông góc; chọn loại tay cầm mở rộng phù hợp bàn tay theo khuyến cáo NIOSH.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164, OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Kìm bằng (Kìm thường / Kìm điện): Làm sạch khớp bản lề, nhỏ 1 giọt dầu máy nếu kẹt, bảo quản nơi khô thoáng.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164, OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Kìm bằng (Kìm thường / Kìm điện): Không dùng kìm bằng thay cờ-lê vặn bu-lông đai ốc (sẽ làm tròn nát cạnh ốc); không dùng gần nguồn điện sống nếu thiếu chuẩn VDE 1000V. Trang bị bảo hộ khuyến nghị: Kính bảo hộ, găng tay phù hợp. (Tránh lỗi: Dùng kìm thay thế búa đóng hoặc vặn siết bu-lông.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (NIOSH 2004-164, OSHA 3080)"
+    }
+  },
+  "pliers_general": {
+    "cong_dung": {
+      "text": "Kìm (Pliers): Nhóm kìm cầm tay cơ khí dùng kẹp, giữ, uốn hoặc cắt dây. Công dụng chính: Hỗ trợ kẹp giữ chi tiết kim loại, uốn dây và cắt dây trong lắp đặt, bảo trì cơ khí/điện.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Kìm (Pliers): Nhóm kìm cầm tay cơ khí dùng kẹp, giữ, uốn hoặc cắt dây. Lưu ý tránh các sai lầm phổ biến: Dùng kìm thay cho cờ-lê hay thanh nạy.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Kìm: Chọn đúng loại kìm (bằng, mỏ nhọn, cắt) tương ứng công việc; bóp đều tay ở khoảng mở công thái học.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Kìm: Lau khô chống gỉ sau khi tiếp xúc ẩm, bôi trơn chốt xoay.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Kìm: Không dùng búa đóng lên thân kìm để cắt dây cứng; kiểm tra lớp bọc tay cầm không rách nứt. Trang bị bảo hộ khuyến nghị: Kính bảo hộ ANSI Z87.1. (Tránh lỗi: Dùng kìm thay cho cờ-lê hay thanh nạy.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    }
+  },
+  "claw_hammer": {
+    "cong_dung": {
+      "text": "Búa nhổ đinh (Claw Hammer): Búa một đầu tròn phẳng đóng đinh và đầu còn lại chẻ chữ V để nhổ đinh. Công dụng chính: Đóng và nhổ đinh trong gia công mộc, đóng kiện gỗ và lắp dựng công trình nhẹ.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Búa nhổ đinh (Claw Hammer): Búa một đầu tròn phẳng đóng đinh và đầu còn lại chẻ chữ V để nhổ đinh. Lưu ý tránh các sai lầm phổ biến: Đóng lệch góc làm cong đinh hoặc mẻ cạnh mặt búa; dùng khi cán lỏng lẻo.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Búa nhổ đinh: Cầm phần đuôi cán búa tạo đòn bẩy tự nhiên, giữ mặt búa đập song song vuông góc vào mũ đinh; kê miếng gỗ lót khi nhổ đinh dài.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Búa nhổ đinh: Kiểm tra độ khít của nêm/chốt đầu búa và vết nứt trên cán gỗ/sợi thủy tinh trước khi đóng.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Búa nhổ đinh: KHÔNG dùng búa nhổ đinh (thép tôi cứng giòn hơn búa nguội) để đập lên đục thép nguội, đầu cờ-lê hay thép tôi vì mặt búa dễ vỡ mẻ mảnh thép văng tốc độ cao. Trang bị bảo hộ khuyến nghị: Kính bảo hộ chống va đập bắt buộc, giày bảo hộ. (Tránh lỗi: Đóng lệch góc làm cong đinh hoặc mẻ cạnh mặt búa; dùng khi cán lỏng lẻo.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    }
+  },
+  "hammer_general": {
+    "cong_dung": {
+      "text": "Búa (Hammer): Dụng cụ đóng tạo xung lực để đóng đinh, gò nắn hoặc tán chi tiết. Công dụng chính: Truyền lực va đập có kiểm soát lên đinh, chốt, đục hoặc chi tiết lắp ghép cơ khí.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080, HSE PUWER)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Búa (Hammer): Dụng cụ đóng tạo xung lực để đóng đinh, gò nắn hoặc tán chi tiết. Lưu ý tránh các sai lầm phổ biến: Không kiểm tra vùng an toàn xung quanh trước khi vung búa.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080, HSE PUWER)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Búa: Kiểm tra mặt đầu búa phẳng sạch dầu mỡ, cán cầm chắc chắn không nứt gãy; quan sát xung quanh trước khi vung búa.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080, HSE PUWER)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Búa: Giữ mặt đóng sạch không dính dầu trượt, kiểm tra chốt nêm đầu búa định kỳ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080, HSE PUWER)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Búa: Loại bỏ hoặc sửa chữa ngay búa lỏng cán, nứt cán, mặt búa sứt mẻ hoặc đục có đầu nấm (mushroomed head). Trang bị bảo hộ khuyến nghị: Kính bảo hộ ANSI Z87.1, găng tay, giày mũi thép. (Tránh lỗi: Không kiểm tra vùng an toàn xung quanh trước khi vung búa.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080, HSE PUWER)"
+    }
+  },
+  "flathead_screwdriver": {
+    "cong_dung": {
+      "text": "Tua vít đầu dẹt (Flathead Screwdriver): Tua-vít lưỡi dẹt phẳng dùng cho vít rãnh thẳng (slotted screw). Công dụng chính: Siết mở các loại vít đầu rãnh thẳng trong tủ điện, thiết bị gia dụng và cơ khí.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Tua vít đầu dẹt (Flathead Screwdriver): Tua-vít lưỡi dẹt phẳng dùng cho vít rãnh thẳng (slotted screw). Lưu ý tránh các sai lầm phổ biến: Dùng lưỡi quá hẹp/mỏng so với rãnh vít làm trượt tòe đầu vít và xước tay.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Tua vít đầu dẹt: Chọn bề rộng và độ dày lưỡi khớp sát chiều dài rãnh vít để tối đa hóa diện tích tiếp xúc; ấn dọc trục vuông góc khi xoay.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Tua vít đầu dẹt: Giữ cạnh lưỡi vuông vức sạch sẽ; nếu chạm điện chỉ dùng loại có chứng nhận cách điện VDE 1000V.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Tua vít đầu dẹt: TUYỆT ĐỐI không dùng tua-vít đầu dẹt thay cho đục thép, thanh nạy nắp hộp hay dụng cụ kiểm tra điện sống không bọc cách điện. Trang bị bảo hộ khuyến nghị: Kính bảo hộ; găng tay/dụng cụ VDE khi thao tác tủ điện. (Tránh lỗi: Dùng lưỡi quá hẹp/mỏng so với rãnh vít làm trượt tòe đầu vít và xước tay.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md (OSHA 3080)"
+    }
+  },
+  "phillips_screwdriver": {
+    "cong_dung": {
+      "text": "Tua vít đầu chữ thập (Bake) (Phillips Screwdriver): Tua-vít đầu dấu cộng 4 cạnh (PH) rất phổ biến cho vít bake. Công dụng chính: Vặn mở vít đầu chữ thập PH0, PH1, PH2, PH3 (phổ biến nhất là PH2 cho dân dụng và cơ khí nhẹ).",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Tua vít đầu chữ thập (Bake) (Phillips Screwdriver): Tua-vít đầu dấu cộng 4 cạnh (PH) rất phổ biến cho vít bake. Lưu ý tránh các sai lầm phổ biến: Dùng mũi PH2 vặn vít chuẩn JIS hoặc PZ.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Tua vít đầu chữ thập (Bake): Đặt trục tua-vít thẳng hàng với trục vít, duy trì lực ấn dọc trục vừa đủ để mũi PH không bị bật trượt (cam-out).",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Tua vít đầu chữ thập (Bake): Làm sạch cặn bẩn rãnh đầu vít và mũi tua-vít; thay thế khi mũi đã mòn tù cạnh.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Tua vít đầu chữ thập (Bake): Phân biệt chuẩn PH (Phillips), PZ (Pozidriv) và JIS (trên xe/máy Nhật) để tránh tòe nát mũ vít; không đóng búa lên chuôi tua-vít thường. Trang bị bảo hộ khuyến nghị: Kính bảo hộ. (Tránh lỗi: Dùng mũi PH2 vặn vít chuẩn JIS hoặc PZ.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    }
+  },
+  "screwdriver_general": {
+    "cong_dung": {
+      "text": "Tua vít (Screwdriver): Nhóm tua-vít cầm tay siết mở vít các chuẩn PH, PZ, JIS hoặc dẹt. Công dụng chính: Lắp ráp và tháo rời các mối ghép bằng vít ren trong cơ khí, điện và nội thất.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Tua vít (Screwdriver): Nhóm tua-vít cầm tay siết mở vít các chuẩn PH, PZ, JIS hoặc dẹt. Lưu ý tránh các sai lầm phổ biến: Giữ vật bằng tay trống phía trước đường trượt của mũi tua-vít.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Tua vít: Chọn đúng hình dạng và cỡ mũi vít khít đầu ốc; giữ thẳng trục và xoay bằng lực cổ tay/cánh tay đều đặn.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Tua vít: Cất gọn theo bộ size, lau sạch dầu mỡ trên tay cầm để không trơn trượt.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Tua vít: Ngắt nguồn điện trước khi sửa chữa thiết bị điện; không cầm vật nhỏ trong lòng bàn tay kia khi đang ấn vặn vít về phía tay. Trang bị bảo hộ khuyến nghị: Kính bảo hộ. (Tránh lỗi: Giữ vật bằng tay trống phía trước đường trượt của mũi tua-vít.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    }
+  },
+  "vernier_calipers": {
+    "cong_dung": {
+      "text": "Thước cặp (Thước kẹp du xích / điện tử) (Vernier Calipers): Dụng cụ đo cơ khí chính xác đo đường kính ngoài, trong, bậc và độ sâu. Công dụng chính: Đo kích thước chi tiết cơ khí chính xác với độ phân giải phổ thông 0.01 mm (điện tử) hoặc 0.02 / 0.05 mm (cơ du xích).",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (ISO 10012 / 17025)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Thước cặp (Thước kẹp du xích / điện tử) (Vernier Calipers): Dụng cụ đo cơ khí chính xác đo đường kính ngoài, trong, bậc và độ sâu. Lưu ý tránh các sai lầm phổ biến: Siết quá chặt gây biến dạng mỏ đo và sai số chuẩn ISO 10012 / ISO-IEC 17025.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (ISO 10012 / 17025)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Thước cặp (Thước kẹp du xích / điện tử): Lau sạch mỏ đo và chi tiết trước khi đo; kẹp vuông góc nhẹ nhàng vừa đủ tiếp xúc (không siết mạnh con lăn), đọc vuông góc với vạch chia.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (ISO 10012 / 17025)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Thước cặp (Thước kẹp du xích / điện tử): Lau sạch bằng khăn mềm sau khi đo, thoa lớp dầu bảo quản rất mỏng (tránh mồ hôi tay gây rỉ), hé nhẹ mỏ đo 1–2 mm trước khi cất hộp chống ẩm, tháo pin nếu không dùng lâu.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (ISO 10012 / 17025)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Thước cặp (Thước kẹp du xích / điện tử): TUYỆT ĐỐI không dùng thước cặp đo vật đang quay trên máy tiện/máy phay; không làm rơi rớt hoặc dùng mỏ đo để vạch dấu kim loại. Trang bị bảo hộ khuyến nghị: Kính bảo hộ trong khu vực gia công. (Tránh lỗi: Siết quá chặt gây biến dạng mỏ đo và sai số chuẩn ISO 10012 / ISO-IEC 17025.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (ISO 10012 / 17025)"
+    }
+  },
+  "tape_measure": {
+    "cong_dung": {
+      "text": "Thước cuộn (Tape Measure): Thước dây thép cuốn lò xo gọn gàng có móc trượt bù độ dày đầu thước. Công dụng chính: Đo chiều dài chi tiết lớn, phôi thép, gỗ, khoảng cách lắp đặt từ vài cm đến vài mét.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Thước cuộn (Tape Measure): Thước dây thép cuốn lò xo gọn gàng có móc trượt bù độ dày đầu thước. Lưu ý tránh các sai lầm phổ biến: Không chú ý đầu móc trượt di động hay kéo gập gãy lá thước.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Thước cuộn: Kéo thước phẳng thẳng đường đo, tận dụng móc trượt đầu thước khi đo tì hoặc móc kéo; thả thu thước có kiểm soát bằng ngón tay hoặc chốt hãm.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Thước cuộn: Lau sạch bụi vữa hoặc nước trên lá thước trước khi cuộn lại vào hộp.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Thước cuộn: KHÔNG thả nút khóa cho lá thước thép bật rút tự do tốc độ cao vì mép thép mỏng sắc rất dễ cắt đứt tay. Trang bị bảo hộ khuyến nghị: Găng tay khi đo cạnh sắc. (Tránh lỗi: Không chú ý đầu móc trượt di động hay kéo gập gãy lá thước.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    }
+  },
+  "steel_ruler": {
+    "cong_dung": {
+      "text": "Thước thép (Steel Ruler): Thước thẳng bằng thép không gỉ vạch khắc mm/inch rõ nét, chịu mài mòn tốt. Công dụng chính: Đo kích thước thẳng nhanh, kiểm tra độ phẳng sơ bộ hoặc làm cữ dẫn hướng vạch dấu chính xác.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Thước thép (Steel Ruler): Thước thẳng bằng thép không gỉ vạch khắc mm/inch rõ nét, chịu mài mòn tốt. Lưu ý tránh các sai lầm phổ biến: Tì lưỡi dao trực tiếp dễ làm trượt lên ngón tay đang giữ thước.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Thước thép: Đặt mép vạch thước sát lên bề mặt đo, nhìn thẳng vuông góc (90°) xuống vạch để tránh sai số thị sai (parallax error).",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Thước thép: Lau khô sạch sau khi dùng, không uốn cong quá mức hay dùng cạnh vạch số để cắt rọc.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Thước thép: Cẩn thận khi dùng dao rọc tì sát thước thép (nên đặt ngón tay giữ xa mép thước và dùng thước có gờ chắn ngón nếu cắt thường xuyên). Trang bị bảo hộ khuyến nghị: Kính bảo hộ khi cắt hoặc vạch dấu. (Tránh lỗi: Tì lưỡi dao trực tiếp dễ làm trượt lên ngón tay đang giữ thước.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    }
+  },
+  "voltage_tester": {
+    "cong_dung": {
+      "text": "Bút thử điện (Voltage Tester): Dụng cụ kiểm tra nhanh sự hiện diện của điện áp xoay chiều trong ổ cắm/mạch điện. Công dụng chính: Xác nhận dây pha mang điện hoặc kiểm tra trạng thái không điện trước khi bảo trì thiết bị.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & OSHA Electrical Safety"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Bút thử điện (Voltage Tester): Dụng cụ kiểm tra nhanh sự hiện diện của điện áp xoay chiều trong ổ cắm/mạch điện. Lưu ý tránh các sai lầm phổ biến: Tin tưởng hoàn toàn một lần chạm khi tay đang đi giày/thảm cách điện quá dày làm đèn neon sáng yếu.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & OSHA Electrical Safety"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Bút thử điện: Kiểm tra hoạt động bút trên nguồn điện chuẩn đang sống trước (Live-Dead-Live check), chạm đầu dò và giữ tay đúng phần đầu tiếp xúc quy định của loại bút.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & OSHA Electrical Safety"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Bút thử điện: Giữ sạch khô phần thân cách điện, thay pin (với bút thử điện tử) khi đèn yếu.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & OSHA Electrical Safety"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Bút thử điện: Không dùng bút thử điện giá rẻ như tua-vít vặn ốc chịu lực lớn; luôn phối hợp đồng hồ VOM đo kiểm chứng lại khi sửa mạch công suất. Trang bị bảo hộ khuyến nghị: Giày cách điện, găng tay cách điện khi kiểm tra tủ điện. (Tránh lỗi: Tin tưởng hoàn toàn một lần chạm khi tay đang đi giày/thảm cách điện quá dày làm đèn neon sáng yếu.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & OSHA Electrical Safety"
+    }
+  },
+  "hand_saw": {
+    "cong_dung": {
+      "text": "Cưa tay (Hand Saw): Cưa lưỡi dài bản rộng bước răng lớn (7–12 TPI) cho vết cắt nhanh trên gỗ/nhựa. Công dụng chính: Cắt thẳng ván gỗ, thanh gỗ dài hoặc cắt thô vật liệu gỗ và ống nhựa.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Cưa tay (Hand Saw): Cưa lưỡi dài bản rộng bước răng lớn (7–12 TPI) cho vết cắt nhanh trên gỗ/nhựa. Lưu ý tránh các sai lầm phổ biến: Đè quá mạnh khi lưỡi bị kẹt làm cong oằn lưỡi cưa.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Cưa tay: Kẹp chặt phôi lên bàn hoặc ê-tô; đặt góc lưỡi khoảng 45° với mặt gỗ (cắt dọc thớ 60°); bắt đầu kéo nhẹ vài nhát lấy rãnh rồi đẩy cắt đều tay.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Cưa tay: Lau sạch nhựa gỗ, thoa dầu chống rỉ mỏng và lắp ốp bọc bảo vệ răng cưa khi cất.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Cưa tay: KHÔNG dùng tay kia giữ ngay sát đường cưa; cố định phôi bằng kẹp C hoặc ê-tô. Trang bị bảo hộ khuyến nghị: Kính bảo hộ, khẩu trang chống bụi gỗ, găng tay phù hợp. (Tránh lỗi: Đè quá mạnh khi lưỡi bị kẹt làm cong oằn lưỡi cưa.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    }
+  },
+  "backsaw": {
+    "cong_dung": {
+      "text": "Cưa lưng (Cưa mộng) (Backsaw): Cưa có thanh sống thép gia cường ở lưng giúp lưỡi thẳng cứng, bước răng mịn (13–20 TPI). Công dụng chính: Cắt mộng gỗ, ghép góc 45° với hộp cữ (miter box) và cắt chi tiết cần đường cắt phẳng mịn chính xác cao.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Cưa lưng (Cưa mộng) (Backsaw): Cưa có thanh sống thép gia cường ở lưng giúp lưỡi thẳng cứng, bước răng mịn (13–20 TPI). Lưu ý tránh các sai lầm phổ biến: Dùng cưa mộng cắt thô gỗ ướt dày làm kẹt lưỡi răng mịn.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Cưa lưng (Cưa mộng): Giữ đường sống cưa chạy êm thẳng, không vặn xoắn cổ tay khi đẩy kéo lưỡi mịn.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Cưa lưng (Cưa mộng): Vệ sinh răng mịn bằng bàn chải mềm, giữ thanh sống lưng thẳng và bảo quản trong bao che răng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Cưa lưng (Cưa mộng): Không cố cắt sâu vượt quá chiều cao sống lưng cưa; kẹp chặt phôi trước khi cắt. Trang bị bảo hộ khuyến nghị: Kính bảo hộ, khẩu trang bụi mịn. (Tránh lỗi: Dùng cưa mộng cắt thô gỗ ướt dày làm kẹt lưỡi răng mịn.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    }
+  },
+  "utility_cutter": {
+    "cong_dung": {
+      "text": "Dao rọc kỹ thuật (Utility Cutter): Dao rọc lưỡi bẻ đốt hoặc lưỡi thay thế có chốt khóa an toàn. Công dụng chính: Cắt bìa carton, dây đai nhựa, vỏ cáp điện, cao su mỏng và vật liệu đóng gói.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Dao rọc kỹ thuật (Utility Cutter): Dao rọc lưỡi bẻ đốt hoặc lưỡi thay thế có chốt khóa an toàn. Lưu ý tránh các sai lầm phổ biến: Đẩy lưỡi ra quá dài dễ gãy văng đốt lưỡi vào mặt/mắt.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Dao rọc kỹ thuật: Chỉ đẩy phần lưỡi nhô ra vừa đủ cắt vật liệu; khóa chốt cố định lưỡi và luôn cắt theo hướng RA XA cơ thể và bàn tay còn lại.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Dao rọc kỹ thuật: Thu gọn hoàn toàn lưỡi vào thân sau mỗi nhát cắt; thay lưỡi ngay khi cùn và bỏ lưỡi cũ vào hộp cứng chuyên dụng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Dao rọc kỹ thuật: Lưỡi cùn buộc tì lực mạnh cực kỳ dễ trượt gây đứt tay nghiêm trọng; tuyệt đối không giữ tay phía trước đường cắt. Trang bị bảo hộ khuyến nghị: Găng tay chống cắt (Cut-resistant level A3+), kính bảo hộ khi bẻ đốt lưỡi. (Tránh lỗi: Đẩy lưỡi ra quá dài dễ gãy văng đốt lưỡi vào mặt/mắt.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md (OSHA 3080)"
+    }
+  },
+  "knife_tool": {
+    "cong_dung": {
+      "text": "Dao kỹ thuật (Knife): Dao lưỡi cố định hoặc gấp dùng trong cắt gọt thủ công và tách vỏ cáp. Công dụng chính: Gọt bavia nhựa, cắt dây đai, bóc tách vật liệu cách điện và bao bì kỹ thuật.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Dao kỹ thuật (Knife): Dao lưỡi cố định hoặc gấp dùng trong cắt gọt thủ công và tách vỏ cáp. Lưu ý tránh các sai lầm phổ biến: Cắt hướng vào lòng bàn tay đang cầm giữ chi tiết.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Dao kỹ thuật: Cắt dứt khoát theo chiều ra xa người, đặt phôi trên thảm cắt hoặc mặt phẳng chắc chắn.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Dao kỹ thuật: Lau sạch nhựa keo, giữ lưỡi sắc và tra vỏ bọc bảo vệ lưỡi sau khi sử dụng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Dao kỹ thuật: Không cầm dao để chọc lỗ, vặn ốc hay chạy/chuyển tay không thu vỏ bọc. Trang bị bảo hộ khuyến nghị: Găng tay chống cắt, kính bảo hộ. (Tránh lỗi: Cắt hướng vào lòng bàn tay đang cầm giữ chi tiết.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    }
+  },
+  "scissors_tool": {
+    "cong_dung": {
+      "text": "Kéo kỹ thuật (Scissors): Kéo lưỡi thép sắc dùng cắt vật liệu tấm mỏng, giấy nhám, dây đai hoặc lá kim loại mỏng. Công dụng chính: Cắt giấy kỹ thuật, băng keo, tấm đệm gioăng, lưới sợi hoặc dây điện nhỏ (loại kéo thợ điện).",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Kéo kỹ thuật (Scissors): Kéo lưỡi thép sắc dùng cắt vật liệu tấm mỏng, giấy nhám, dây đai hoặc lá kim loại mỏng. Lưu ý tránh các sai lầm phổ biến: Dùng mũi kéo cạy vật cứng làm cong lệch lưỡi.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Kéo kỹ thuật: Đặt vật liệu sâu vào phần giao hai lưỡi gần trục vít để cắt ngọt, giữ mũi kéo hướng ra xa cơ thể.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Kéo kỹ thuật: Lau sạch keo dính bằng cồn nhẹ và siết chỉnh lại ốc trục nếu kéo bị lỏng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Kéo kỹ thuật: Không dùng kéo cắt giấy thường để cắt dây thép cứng làm mẻ lưỡi và kẹt khớp. Trang bị bảo hộ khuyến nghị: Kính bảo hộ khi cắt vật liệu đàn hồi. (Tránh lỗi: Dùng mũi kéo cạy vật cứng làm cong lệch lưỡi.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md"
+    }
+  },
+  "drill": {
+    "cong_dung": {
+      "text": "Máy khoan cầm tay (Drill): Dụng cụ điện/pin cầm tay quay mũi khoan để tạo lỗ trên kim loại, gỗ, bê tông. Công dụng chính: Khoan tạo lỗ lắp bu-lông, bắt vít, khoét lỗ kỹ thuật trên nhiều vật liệu khi lắp đúng loại mũi khoan.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Máy khoan cầm tay (Drill): Dụng cụ điện/pin cầm tay quay mũi khoan để tạo lỗ trên kim loại, gỗ, bê tông. Lưu ý tránh các sai lầm phổ biến: Cầm phôi kim loại nhỏ bằng tay trần khi khoan dễ bị vặn xoay gây đứt tay nặng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Máy khoan cầm tay: Lắp mũi khoan đúng chuẩn (HSS cho kim loại, mũi xoắn cho gỗ), siết chặt đầu kẹp mâm cặp và kẹp cố định phôi bằng ê-tô; chấm lỗ định tâm trước khi khoan kim loại.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Máy khoan cầm tay: Thổi sạch bụi khe tản nhiệt, bảo quản pin Li-ion nơi mát (tránh cạn kiệt 0% quá lâu), kiểm tra dây nguồn không trầy xước.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Máy khoan cầm tay: BẮT BUỘC rút phích điện hoặc tháo pin trước khi thay mũi khoan; KHÔNG đeo găng tay vải lỏng dễ bị cuốn vào trục quay; buộc gọn tóc/áo rộng; đeo kính bảo hộ và bảo vệ thính giác. Trang bị bảo hộ khuyến nghị: Kính bảo hộ bắt buộc, chụp/nút tai chống ồn, KHÔNG mặc đồ/găng tay lỏng dễ cuốn trục. (Tránh lỗi: Cầm phôi kim loại nhỏ bằng tay trần khi khoan dễ bị vặn xoay gây đứt tay nặng.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "03_thuoc_cap_thuoc_cuon_cua_va_dung_cu_cat_khoan.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    }
+  },
+  "bolt": {
+    "cong_dung": {
+      "text": "Bu lông (Bolt): Chi tiết lắp xiết có ren ngoài kết hợp cùng đai ốc (ê-cu) tạo liên kết chịu lực. Công dụng chính: Liên kết các kết cấu máy, khung thép và mặt bích chịu kéo/cắt cao có thể tháo lắp lặp lại.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Bu lông (Bolt): Chi tiết lắp xiết có ren ngoài kết hợp cùng đai ốc (ê-cu) tạo liên kết chịu lực. Lưu ý tránh các sai lầm phổ biến: Lắp sai bước ren hoặc siết quá mô-men giới hạn làm đứt bu-lông.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Bu lông: Làm sạch rãnh ren, đặt bu-lông thẳng trục lỗ và VẶN TAY tối thiểu 2–3 vòng đầu trước khi đặt cờ-lê/súng xiết; dùng thêm long đen phẳng/vênh.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Bu lông: Kiểm tra cấp bền (4.6, 8.8, 10.9, 12.9) và bước ren (thô/mịn); thay mới nếu thấy biến dạng ren hoặc gỉ rỗ nặng.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Bu lông: Không dùng súng xiết lực trực tiếp ngay vòng đầu vì dễ gây cháy ren (cross-threading); nếu ốc kẹt rỉ sét hãy xịt dầu thẩm thấu trước. Trang bị bảo hộ khuyến nghị: Kính bảo hộ và găng tay khi tháo lắp rỉ sét. (Tránh lỗi: Lắp sai bước ren hoặc siết quá mô-men giới hạn làm đứt bu-lông.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md & 04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    }
+  },
+  "nut": {
+    "cong_dung": {
+      "text": "Đai ốc (Ê-cu) (Nut): Chi tiết có lỗ ren trong thường dạng lục giác lắp khớp với bu-lông hoặc thanh ren. Công dụng chính: Khóa chặt mối ghép ren với bu-lông (gồm ê-cu thường, ê-cu tự hãm nylon, ê-cu tai hồng).",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Đai ốc (Ê-cu) (Nut): Chi tiết có lỗ ren trong thường dạng lục giác lắp khớp với bu-lông hoặc thanh ren. Lưu ý tránh các sai lầm phổ biến: Siết bằng mỏ lết lỏng hàm làm tròn cạnh đai ốc.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Đai ốc (Ê-cu): Kiểm tra khớp cỡ ren với bu-lông trước bằng tay, dùng cờ-lê đúng size ôm chặt 6 cạnh để siết.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Đai ốc (Ê-cu): Phân loại theo cỡ ren (M4, M6, M8, M10, M12...) vào khay hộp có nhãn.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Đai ốc (Ê-cu): Không dùng lại đai ốc tự hãm vòng nylon đã mất ma sát giữ cho các vị trí rung động an toàn quan trọng. Trang bị bảo hộ khuyến nghị: Kính bảo hộ khi dùng máy xiết. (Tránh lỗi: Siết bằng mỏ lết lỏng hàm làm tròn cạnh đai ốc.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    }
+  },
+  "screw": {
+    "cong_dung": {
+      "text": "Vít (Screw): Chi tiết ren có đầu xẻ rãnh (dẹt/bake/lục giác) tự tạo ren hoặc bắt vào lỗ ren sẵn. Công dụng chính: Cố định gỗ, tôn mỏng, vỏ thiết bị hoặc chi tiết máy nhẹ (vít gỗ, vít tự khoan, vít máy).",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Vít (Screw): Chi tiết ren có đầu xẻ rãnh (dẹt/bake/lục giác) tự tạo ren hoặc bắt vào lỗ ren sẵn. Lưu ý tránh các sai lầm phổ biến: Chọn mũi tua-vít nhỏ hơn mũ vít làm tòe rãnh vít.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Vít: Khoan lỗ mồi đường kính phù hợp trước khi bắt vào gỗ cứng hoặc kim loại để tránh nứt phôi và gãy vít; chọn đúng đầu tua-vít.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Vít: Giữ hộp vít khô ráo tránh oxy hóa rãnh mũ vít.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Vít: Không cầm cố định tấm vật liệu nhỏ sau lưng vị trí mũi vít xuyên ra; đeo kính bảo hộ khi dùng máy bắt vít. Trang bị bảo hộ khuyến nghị: Kính bảo hộ. (Tránh lỗi: Chọn mũi tua-vít nhỏ hơn mũ vít làm tòe rãnh vít.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    }
+  },
+  "nail": {
+    "cong_dung": {
+      "text": "Đinh (Nail): Chốt kim loại trơn hoặc xoắn đầu nhọn dùng đóng cố định kết cấu gỗ. Công dụng chính: Liên kết ván gỗ, khung đóng kiện, ván khuôn nhanh bằng lực đóng búa.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Đinh (Nail): Chốt kim loại trơn hoặc xoắn đầu nhọn dùng đóng cố định kết cấu gỗ. Lưu ý tránh các sai lầm phổ biến: Cố đóng tiếp khi đinh đã bắt đầu cong gây văng trượt búa vào tay.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Đinh: Giữ đinh nhẹ bằng ngón tay hoặc kìm mũi nhọn, gõ nhẹ 1–2 nhát đầu cho đinh đứng vững rồi rút tay ra trước khi đóng mạnh dứt khoát.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Đinh: Bảo quản trong hộp kín có gói chống ẩm; loại bỏ đinh cong hoặc rỉ nặng trước khi đóng.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Đinh: Đinh công thép (đinh bê tông) RẤT GIÒN, bắt buộc đeo kính bảo hộ chống mảnh vỡ khi đóng vào tường gạch/bê tông. Trang bị bảo hộ khuyến nghị: Kính bảo hộ bắt buộc. (Tránh lỗi: Cố đóng tiếp khi đinh đã bắt đầu cong gây văng trượt búa vào tay.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    }
+  },
+  "ptfe_tape": {
+    "cong_dung": {
+      "text": "Băng tan (Cao su non PTFE) (PTFE Thread Seal Tape): Băng màng mỏng PTFE trắng chống rò rỉ và bôi trơn khớp nối ren ống. Công dụng chính: Quấn làm kín cho mối nối ren ống dẫn nước, khí nén có ren côn (không dùng làm kín cho ren ống dẫn dầu phanh hay chỗ làm kín bằng gioăng mặt bích).",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Băng tan (Cao su non PTFE) (PTFE Thread Seal Tape): Băng màng mỏng PTFE trắng chống rò rỉ và bôi trơn khớp nối ren ống. Lưu ý tránh các sai lầm phổ biến: Quấn ngược chiều vặn khiến băng dồn cục và rò rỉ nước/khí.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Băng tan (Cao su non PTFE): Làm sạch ren ống, quấn đúng THEO CHIỀU KIM ĐỒNG HỒ nhìn từ đầu ren vào (cùng chiều vặn siết để băng không bị bung xoắn ngược), thường quấn 3–6 vòng chồng mí đều và vuốt ôm sát ren.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Băng tan (Cao su non PTFE): Đậy nắp cuộn nhựa bảo vệ để tránh bụi bẩn dầu mỡ bám vào màng PTFE.",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Băng tan (Cao su non PTFE): Không quấn che trùm quá mép đầu ống vì mảnh PTFE thừa có thể rách rơi vào bên trong gây kẹt van hoặc đầu phun. Trang bị bảo hộ khuyến nghị: Găng tay sạch khi lắp ống. (Tránh lỗi: Quấn ngược chiều vặn khiến băng dồn cục và rò rỉ nước/khí.)",
+      "source": "https://www.cdc.gov/niosh/docs/2004-164/pdfs/2004-164.pdf",
+      "ref_label": "02_kim_bua_tua_vit_va_chi_tiet_lap_xi.md"
+    }
+  },
+  "brush_tool": {
+    "cong_dung": {
+      "text": "Cọ / Bàn chải vệ sinh cơ khí (Brush): Cọ quét bụi, phoi gia công hoặc bàn chải sắt đánh sạch rỉ sét bề mặt. Công dụng chính: Quét dọn phoi kim loại quanh bàn máy, đánh rỉ bu-lông, bôi dầu bảo quản lên bề mặt dụng cụ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Cọ / Bàn chải vệ sinh cơ khí (Brush): Cọ quét bụi, phoi gia công hoặc bàn chải sắt đánh sạch rỉ sét bề mặt. Lưu ý tránh các sai lầm phổ biến: Dùng bàn chải thép đánh rỉ mà không đeo kính làm sợi thép nhỏ gãy bắn vào mắt.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Cọ / Bàn chải vệ sinh cơ khí: Quét theo một chiều có kiểm soát; dùng đúng loại bàn chải sợi đồng/nhựa cho bề mặt mềm để tránh trầy xước.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Cọ / Bàn chải vệ sinh cơ khí: Giũ sạch phoi sắt và dầu bẩn sau khi sử dụng, treo ráo lông cọ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Cọ / Bàn chải vệ sinh cơ khí: TUYỆT ĐỐI không dùng tay không gạt phoi tiện sắc bén hoặc quét trực tiếp gần trục máy đang quay; đeo kính bảo hộ khi dùng bàn chải sắt đánh rỉ. Trang bị bảo hộ khuyến nghị: Kính bảo hộ, khẩu trang bụi khi đánh rỉ. (Tránh lỗi: Dùng bàn chải thép đánh rỉ mà không đeo kính làm sợi thép nhỏ gãy bắn vào mắt.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt"
+    }
+  },
+  "toolbox": {
+    "cong_dung": {
+      "text": "Hộp đựng dụng cụ (Toolbox): Thùng/tủ phân ngăn bảo quản, sắp xếp và mang vác dụng cụ cơ khí an toàn. Công dụng chính: Tổ chức lưu trữ dụng cụ theo nhóm chức năng, chống ẩm gỉ sét và giúp tìm kiếm nhanh tại xưởng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (5S Workshop)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Hộp đựng dụng cụ (Toolbox): Thùng/tủ phân ngăn bảo quản, sắp xếp và mang vác dụng cụ cơ khí an toàn. Lưu ý tránh các sai lầm phổ biến: Ném lẫn lộn thước cặp chung với búa và cờ-lê làm hỏng mặt đo.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (5S Workshop)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Hộp đựng dụng cụ: Đặt dụng cụ nặng (búa, cờ-lê lớn) ở khay dưới cùng; dụng cụ đo chính xác (thước cặp, đồng hồ so) có hộp xốp riêng ở tầng trên.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (5S Workshop)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Hộp đựng dụng cụ: Đặt gói hút ẩm silica gel bên trong, khóa chốt nắp chắc chắn trước khi nhấc quai xách.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (5S Workshop)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Hộp đựng dụng cụ: Kiểm tra tổng tải trọng quai xách và khóa cài tránh bung rơi dụng cụ nặng lên chân; xếp mũi dao/đục quay vào trong hoặc có bọc nắp. Trang bị bảo hộ khuyến nghị: Giày bảo hộ mũi thép khi di chuyển thùng đồ nặng. (Tránh lỗi: Ném lẫn lộn thước cặp chung với búa và cờ-lê làm hỏng mặt đo.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (5S Workshop)"
+    }
+  },
+  "rope": {
+    "cong_dung": {
+      "text": "Dây thừng / Dây cáp (Rope): Dây buộc, chằng giữ vật tư hoặc hỗ trợ nâng hạ tải nhẹ trong công trường/xưởng. Công dụng chính: Chằng buộc hàng hóa, giữ cố định dụng cụ làm việc trên cao hoặc kéo vật tư nhẹ.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt & OSHA Rigging Basics"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Dây thừng / Dây cáp (Rope): Dây buộc, chằng giữ vật tư hoặc hỗ trợ nâng hạ tải nhẹ trong công trường/xưởng. Lưu ý tránh các sai lầm phổ biến: Cột tải nặng vượt quá giới hạn làm việc an toàn (WLL) của dây.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt & OSHA Rigging Basics"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Dây thừng / Dây cáp: Kiểm tra dọc thân dây tìm vết sờn, đứt tao, mục ẩm hoặc hóa chất ăn mòn trước khi chịu tải; thắt nút đúng kỹ thuật.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt & OSHA Rigging Basics"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Dây thừng / Dây cáp: Cuộn gọn gàng, phơi khô tự nhiên (tránh ánh nắng gắt lâu ngày đối với dây tổng hợp) và tránh cạnh kim loại sắc.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt & OSHA Rigging Basics"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Dây thừng / Dây cáp: KHÔNG dùng dây thừng thường chưa kiểm định tải trọng làm cáp cẩu vật nặng phía trên người; bảo vệ dây tại góc cạnh sắc bằng đệm lót. Trang bị bảo hộ khuyến nghị: Găng tay da chống bỏng ma sát khi kéo dây. (Tránh lỗi: Cột tải nặng vượt quá giới hạn làm việc an toàn (WLL) của dây.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt & OSHA Rigging Basics"
+    }
+  },
+  "gun_tool": {
+    "cong_dung": {
+      "text": "Súng bắn keo / Súng nhiệt / Súng bắn đinh (Gun): Nhóm dụng cụ cầm tay dạng cò bóp (keo nến, silicon, khò nhiệt hoặc bắn đinh/ghim). Công dụng chính: Bơm keo làm kín/gắn kết, gia nhiệt co màng hoặc bắn đinh ghim cố định nhanh trong xưởng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Súng bắn keo / Súng nhiệt / Súng bắn đinh (Gun): Nhóm dụng cụ cầm tay dạng cò bóp (keo nến, silicon, khò nhiệt hoặc bắn đinh/ghim). Lưu ý tránh các sai lầm phổ biến: Đặt nằm ngang súng nhiệt/keo đang nóng trực tiếp lên bàn gỗ hoặc dây điện.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Súng bắn keo / Súng nhiệt / Súng bắn đinh: Kiểm tra đầu phun/ống dẫn, lắp thanh keo/đinh đúng cỡ, gác trên chân đế chuyên dụng khi chưa dùng.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Súng bắn keo / Súng nhiệt / Súng bắn đinh: Làm sạch keo thừa quanh đầu vòi khi vừa nguội bớt, ngắt nguồn điện/khí nén sau ca làm việc.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Súng bắn keo / Súng nhiệt / Súng bắn đinh: Với súng nhiệt/keo nóng: đầu vòi đạt 150–500°C gây bỏng nặng và nguy cơ cháy vật liệu dễ bắt lửa. Với súng bắn đinh: TUYỆT ĐỐI giữ khóa an toàn đầu mũi, không chĩa về phía người khác. Trang bị bảo hộ khuyến nghị: Kính bảo hộ bắt buộc, găng tay chịu nhiệt hoặc chống va đập phù hợp. (Tránh lỗi: Đặt nằm ngang súng nhiệt/keo đang nóng trực tiếp lên bàn gỗ hoặc dây điện.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA 3080)"
+    }
+  },
+  "gasoline_can": {
+    "cong_dung": {
+      "text": "Can nhiên liệu (Gasoline Can): Bình/can chuyên dụng chứa xăng dầu phục vụ máy nổ và dung môi vệ sinh công nghiệp. Công dụng chính: Lưu trữ và châm nhiên liệu an toàn cho động cơ xăng, máy phát điện hoặc thiết bị cắt dùng nhiên liệu.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA Flammable Liquids)"
+    },
+    "cach_chon": {
+      "text": "Lựa chọn Can nhiên liệu (Gasoline Can): Bình/can chuyên dụng chứa xăng dầu phục vụ máy nổ và dung môi vệ sinh công nghiệp. Lưu ý tránh các sai lầm phổ biến: Đựng xăng trong chai nhựa mỏng không đạt chuẩn tĩnh điện.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA Flammable Liquids)"
+    },
+    "huong_dan": {
+      "text": "Hướng dẫn sử dụng Can nhiên liệu: Chỉ dùng can đạt chuẩn chống tĩnh điện, dán nhãn rõ tên nhiên liệu bên trong, vặn kín nắp và chiết rót qua phễu ở nơi thoáng khí.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA Flammable Liquids)"
+    },
+    "bao_quan": {
+      "text": "Cách bảo quản Can nhiên liệu: Cất giữ trong tủ/khu vực thông thoáng tránh nắng nóng và cách xa nguồn phát tia lửa điện, máy hàn/máy mài.",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA Flammable Liquids)"
+    },
+    "an_toan": {
+      "text": "An toàn lao động & PPE khi dùng Can nhiên liệu: CẢNH BÁO CHÁY NỔ CAO: Hơi xăng nặng tích tụ dễ gây nổ; không hút thuốc, không hàn cắt gần khu vực đặt can nhiên liệu. Trang bị bảo hộ khuyến nghị: Găng tay chống hóa chất, bình chữa cháy bột/CO2 sẵn sàng tại khu lưu trữ. (Tránh lỗi: Đựng xăng trong chai nhựa mỏng không đạt chuẩn tĩnh điện.)",
+      "source": "https://www.osha.gov/hand-power-tools",
+      "ref_label": "04_an_toan_lao_dong_va_bao_quan_dung_cu.txt (OSHA Flammable Liquids)"
+    }
+  }
+}

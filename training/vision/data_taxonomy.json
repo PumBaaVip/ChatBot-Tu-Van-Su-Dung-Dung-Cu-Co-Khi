@@ -1,0 +1,64 @@
+{
+  "parents": {
+    "claw_hammer": "hammer_general",
+    "cutting_pliers": "pliers_general",
+    "needle_nose_pliers": "pliers_general",
+    "regular_pliers": "pliers_general",
+    "flathead_screwdriver": "screwdriver_general",
+    "phillips_screwdriver": "screwdriver_general",
+    "adjustable_wrench": "wrench_general",
+    "non_adjustable_wrench": "wrench_general",
+    "gas_wrench": "wrench_general",
+    "ratchet": "wrench_general",
+    "backsaw": "hand_saw"
+  },
+  "candidates": {
+    "dataset_1": {
+      "locking_pliers": ["Kìm chết", "Locking Pliers", "pliers_general", "Locking pliers"],
+      "circlip_pliers": ["Kìm phe", "Circlip Pliers", "pliers_general", "Circlip pliers", "Retaining ring pliers"],
+      "tongue_groove_pliers": ["Kìm mỏ quạ", "Tongue-and-Groove Pliers", "pliers_general", "Tongue-and-groove pliers"],
+      "impact_screwdriver": ["Tua vít đóng", "Manual Impact Screwdriver", "screwdriver_general", "Impact drivers"],
+      "torx_key_set": ["Bộ khóa hoa thị", "Torx Key Set", null, "Torx"],
+      "wire_stripper": ["Kìm tuốt dây", "Wire Stripper", "pliers_general", "Wire strippers"],
+      "crimping_pliers": ["Kìm bấm cos", "Crimping Pliers", "pliers_general", "Crimping tools"],
+      "flare_nut_wrench": ["Cờ lê đai ốc ống", "Flare-Nut Wrench", "non_adjustable_wrench", "Flare nut wrenches"],
+      "deburring_tool": ["Dao phá ba via", "Deburring Tool", null, "Deburring tools"],
+      "center_punch": ["Đột dấu tâm", "Center Punch", null, "Center punches"],
+      "feeler_gauge": ["Thước lá căn", "Feeler Gauge", null, "Feeler gauges"],
+      "thread_pitch_gauge": ["Dưỡng đo bước ren", "Thread Pitch Gauge", null, "Thread pitch gauges"],
+      "radius_gauge": ["Dưỡng đo bán kính", "Radius Gauge", null, "Radius gauges"],
+      "engineers_square": ["Thước vuông cơ khí", "Engineer's Square", null, "Try squares"]
+    },
+    "dataset_2": {
+      "rubber_mallet": ["Búa cao su", "Rubber Mallet", "hammer_general", "Rubber mallets"],
+      "ball_peen_hammer": ["Búa đầu bi", "Ball-Peen Hammer", "hammer_general", "Ball-peen hammers"],
+      "dead_blow_hammer": ["Búa chống nảy", "Dead-Blow Hammer", "hammer_general", "Dead blow hammers"],
+      "pipe_cutter": ["Dao cắt ống", "Pipe Cutter", null, "Pipe cutters"],
+      "c_clamp": ["Kẹp chữ C", "C-Clamp", null, "C-clamps (tools)"],
+      "f_clamp": ["Kẹp chữ F", "F-Clamp", null, "Bar clamps"]
+    },
+    "dataset_3": {
+      "torque_wrench": ["Cờ lê lực", "Torque Wrench", "wrench_general", "Torque wrenches"],
+      "bearing_puller": ["Cảo vòng bi", "Bearing Puller", null, "Extractors (tools)"],
+      "blind_rivet_pliers": ["Kìm rút đinh tán", "Manual Blind Riveter", null, "Rivetting tools"],
+      "bolt_cutter": ["Kìm cắt bu lông", "Bolt Cutter", null, "Bolt cutters"],
+      "tap_die_set": ["Bộ taro và bàn ren", "Tap and Die Set", null, "Threading tools"],
+      "tube_bender": ["Dụng cụ uốn ống", "Tube Bender", null, "Pipe benders"],
+      "cold_chisel": ["Đục nguội", "Cold Chisel", null, "Cold chisels"],
+      "bench_vise": ["Ê tô cơ khí", "Bench Vise", null, "Bench vises"],
+      "step_drill_bit": ["Mũi khoan bước", "Step Drill Bit", null, "Step drills"],
+      "hole_saw": ["Mũi khoét lỗ", "Hole Saw", null, "Hole saws"],
+      "screw_extractor": ["Dụng cụ tháo vít gãy", "Screw Extractor", null, "Screw extractors"],
+      "outside_micrometer": ["Panme ngoài", "Outside Micrometer", null, "Micrometers"],
+      "dial_indicator": ["Đồng hồ so", "Dial Indicator", null, "Dial indicators"],
+      "dial_bore_gauge": ["Đồng hồ đo lỗ", "Dial Bore Gauge", null, "Bore gauges"],
+      "digital_angle_gauge": ["Thước đo góc điện tử", "Digital Angle Gauge", null, "Digital inclinometers"],
+      "height_gauge": ["Thước đo cao", "Height Gauge", null, "Height gauges"],
+      "depth_gauge": ["Thước đo sâu", "Depth Gauge", null, "Depth gauges (measuring instruments)"],
+      "spirit_level": ["Thước thủy", "Spirit Level", null, "Spirit levels"],
+      "tachometer": ["Máy đo tốc độ vòng quay", "Tachometer", null, "Tachometers"],
+      "infrared_thermometer": ["Nhiệt kế hồng ngoại", "Infrared Thermometer", null, "Infrared thermometers"],
+      "ultrasonic_thickness_gauge": ["Máy đo độ dày siêu âm", "Ultrasonic Thickness Gauge", null, "Ultrasonic thickness gauges"]
+    }
+  }
+}

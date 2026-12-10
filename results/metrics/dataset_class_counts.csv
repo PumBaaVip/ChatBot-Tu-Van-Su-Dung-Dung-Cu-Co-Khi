@@ -1,0 +1,50 @@
+dataset,format,class_name,count
+dataset_1,object_detection_coco,Adjustable Wrench,217
+dataset_1,object_detection_coco,Allen Key,223
+dataset_1,object_detection_coco,Allen Key Set,217
+dataset_1,object_detection_coco,Bolt,223
+dataset_1,object_detection_coco,Brush,218
+dataset_1,object_detection_coco,Claw Hammer,217
+dataset_1,object_detection_coco,Cutting Pliers,217
+dataset_1,object_detection_coco,Flathead Screwdriver,220
+dataset_1,object_detection_coco,Hand Saw,218
+dataset_1,object_detection_coco,Knife,219
+dataset_1,object_detection_coco,Nail,220
+dataset_1,object_detection_coco,Needle-Nose Pliers,219
+dataset_1,object_detection_coco,Non Adjustable Wrench,219
+dataset_1,object_detection_coco,Nut,224
+dataset_1,object_detection_coco,PTFE Thread Seal Tape,220
+dataset_1,object_detection_coco,Phillips Screwdriver,222
+dataset_1,object_detection_coco,Regular Pliers,217
+dataset_1,object_detection_coco,Scissors,217
+dataset_1,object_detection_coco,Screw,219
+dataset_1,object_detection_coco,Steel Ruler,219
+dataset_1,object_detection_coco,Tape Measure,219
+dataset_1,object_detection_coco,Utility Cutter,221
+dataset_1,object_detection_coco,Vernier Calipers,222
+dataset_1,object_detection_coco,Voltage Tester,219
+dataset_2,image_classification_folders,Gasoline Can,246
+dataset_2,image_classification_folders,Hammer,1826
+dataset_2,image_classification_folders,Pebbels,629
+dataset_2,image_classification_folders,Rope,335
+dataset_2,image_classification_folders,Screw Driver,1969
+dataset_2,image_classification_folders,Toolbox,482
+dataset_2,image_classification_folders,Wrench,1643
+dataset_2,image_classification_folders,pliers,397
+dataset_3,object_detection_parquet,Adjustable spanner,3452
+dataset_3,object_detection_parquet,Backsaw,211
+dataset_3,object_detection_parquet,Calipers,483
+dataset_3,object_detection_parquet,Cutting pliers,705
+dataset_3,object_detection_parquet,Drill,165
+dataset_3,object_detection_parquet,Gas wrench,1188
+dataset_3,object_detection_parquet,Gun,65
+dataset_3,object_detection_parquet,Hammer,3464
+dataset_3,object_detection_parquet,Hand,541
+dataset_3,object_detection_parquet,Handsaw,157
+dataset_3,object_detection_parquet,Needle-nose pliers,1467
+dataset_3,object_detection_parquet,Pliers,1360
+dataset_3,object_detection_parquet,Ratchet,1376
+dataset_3,object_detection_parquet,Screwdriver,8308
+dataset_3,object_detection_parquet,Tape measure,563
+dataset_3,object_detection_parquet,Utility knife,512
+dataset_3,object_detection_parquet,Wrench,4455

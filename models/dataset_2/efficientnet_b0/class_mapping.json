@@ -1,0 +1,34 @@
+{
+  "dataset_name": "dataset_2",
+  "num_classes": 8,
+  "class_to_id": {
+    "Gasoline Can": 0,
+    "Hammer": 1,
+    "Pebbels": 2,
+    "Rope": 3,
+    "Screw Driver": 4,
+    "Toolbox": 5,
+    "Wrench": 6,
+    "pliers": 7
+  },
+  "id_to_class": {
+    "0": "Gasoline Can",
+    "1": "Hammer",
+    "2": "Pebbels",
+    "3": "Rope",
+    "4": "Screw Driver",
+    "5": "Toolbox",
+    "6": "Wrench",
+    "7": "pliers"
+  },
+  "vietnamese_names": {
+    "Gasoline Can": "Can nhiên liệu",
+    "Hammer": "Búa",
+    "Pebbels": "Đá cuội / Sỏi (lớp nhiễu nền)",
+    "Rope": "Dây thừng / Dây cáp",
+    "Screw Driver": "Tua vít",
+    "Toolbox": "Hộp đựng dụng cụ",
+    "Wrench": "Cờ lê",
+    "pliers": "Kìm"
+  }
+}

@@ -1,0 +1,48 @@
+# Môi trường ảo Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Biến môi trường & khóa bí mật
+.env
+.env.local
+*.key
+*.pem
+
+# Dữ liệu dung lượng lớn & chỉ mục vector
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/splits/*
+!data/splits/.gitkeep
+data/knowledge_base/faiss_index/*
+
+# Trọng số mô hình đã huấn luyện (tránh phình repo Git)
+models/**/*.pt
+models/**/*.pth
+models/**/*.ckpt
+models/**/*.onnx
+models/**/*.safetensors
+
+# Cơ sở dữ liệu, tệp ảnh tải lên & nhật ký chạy
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/chat_uploads/
+results/logs/*.log
+
+# Gói đóng gói tạm cho Google Colab
+colab_bundle/
+.data_staging/
+
+# IDE & Hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

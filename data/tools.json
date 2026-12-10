@@ -1,0 +1,604 @@
+{
+  "adjustable_wrench": {
+    "name": "Mỏ lết (Cờ lê điều chỉnh)",
+    "name_en": "Adjustable Wrench",
+    "category": "wrench_torque",
+    "aliases": [
+      "Mỏ lết (Cờ lê điều chỉnh)",
+      "Adjustable Wrench",
+      "Adjustable spanner",
+      "mỏ lết",
+      "mỏ lết điều chỉnh",
+      "cờ lê điều chỉnh",
+      "cờ lê mỏ lết"
+    ],
+    "dataset_labels": [
+      "Adjustable Wrench",
+      "Adjustable spanner"
+    ],
+    "is_mechanical_tool": true
+  },
+  "non_adjustable_wrench": {
+    "name": "Cờ lê cố định",
+    "name_en": "Non Adjustable Wrench",
+    "category": "wrench_torque",
+    "aliases": [
+      "Cờ lê cố định",
+      "Non Adjustable Wrench",
+      "cờ lê cố định",
+      "cờ lê vòng",
+      "cờ lê miệng",
+      "cà lê cố định"
+    ],
+    "dataset_labels": [
+      "Non Adjustable Wrench"
+    ],
+    "is_mechanical_tool": true
+  },
+  "wrench_general": {
+    "name": "Cờ lê",
+    "name_en": "Wrench",
+    "category": "wrench_torque",
+    "aliases": [
+      "Cờ lê",
+      "Wrench",
+      "cờ lê",
+      "cà lê",
+      "cờ-lê"
+    ],
+    "dataset_labels": [
+      "Wrench"
+    ],
+    "is_mechanical_tool": true
+  },
+  "gas_wrench": {
+    "name": "Cờ lê ống / Cờ lê vặn van gas",
+    "name_en": "Gas wrench",
+    "category": "wrench_torque",
+    "aliases": [
+      "Cờ lê ống / Cờ lê vặn van gas",
+      "Gas wrench",
+      "cờ lê ống",
+      "cờ lê vặn van gas",
+      "kìm ống",
+      "cờ lê răng"
+    ],
+    "dataset_labels": [
+      "Gas wrench"
+    ],
+    "is_mechanical_tool": true
+  },
+  "ratchet": {
+    "name": "Cần siết tự động (Cần lắc / Tay vặn cóc)",
+    "name_en": "Ratchet",
+    "category": "wrench_torque",
+    "aliases": [
+      "Cần siết tự động (Cần lắc / Tay vặn cóc)",
+      "Ratchet",
+      "cần siết tự động",
+      "tay vặn cóc",
+      "cần lắc",
+      "cờ lê cóc",
+      "tay vặn khẩu"
+    ],
+    "dataset_labels": [
+      "Ratchet"
+    ],
+    "is_mechanical_tool": true
+  },
+  "allen_key": {
+    "name": "Lục giác đơn",
+    "name_en": "Allen Key",
+    "category": "wrench_torque",
+    "aliases": [
+      "Lục giác đơn",
+      "Allen Key",
+      "lục giác",
+      "lục giác đơn",
+      "khóa lục giác",
+      "chìa lục giác"
+    ],
+    "dataset_labels": [
+      "Allen Key"
+    ],
+    "is_mechanical_tool": true
+  },
+  "allen_key_set": {
+    "name": "Bộ khóa lục giác",
+    "name_en": "Allen Key Set",
+    "category": "wrench_torque",
+    "aliases": [
+      "Bộ khóa lục giác",
+      "Allen Key Set",
+      "bộ khóa lục giác",
+      "bộ lục giác"
+    ],
+    "dataset_labels": [
+      "Allen Key Set"
+    ],
+    "is_mechanical_tool": true
+  },
+  "cutting_pliers": {
+    "name": "Kìm cắt",
+    "name_en": "Cutting Pliers",
+    "category": "pliers_gripping",
+    "aliases": [
+      "Kìm cắt",
+      "Cutting Pliers",
+      "Cutting pliers",
+      "kìm cắt",
+      "kiềm cắt",
+      "kềm cắt"
+    ],
+    "dataset_labels": [
+      "Cutting Pliers",
+      "Cutting pliers"
+    ],
+    "is_mechanical_tool": true
+  },
+  "needle_nose_pliers": {
+    "name": "Kìm mỏ nhọn",
+    "name_en": "Needle-Nose Pliers",
+    "category": "pliers_gripping",
+    "aliases": [
+      "Kìm mỏ nhọn",
+      "Needle-Nose Pliers",
+      "Needle-nose pliers",
+      "kìm mỏ nhọn",
+      "kìm nhọn",
+      "kiềm mỏ nhọn"
+    ],
+    "dataset_labels": [
+      "Needle-Nose Pliers",
+      "Needle-nose pliers"
+    ],
+    "is_mechanical_tool": true
+  },
+  "regular_pliers": {
+    "name": "Kìm bằng (Kìm thường / Kìm điện)",
+    "name_en": "Regular Pliers",
+    "category": "pliers_gripping",
+    "aliases": [
+      "Kìm bằng (Kìm thường / Kìm điện)",
+      "Regular Pliers",
+      "kìm bằng",
+      "kìm thường",
+      "kìm điện"
+    ],
+    "dataset_labels": [
+      "Regular Pliers"
+    ],
+    "is_mechanical_tool": true
+  },
+  "pliers_general": {
+    "name": "Kìm",
+    "name_en": "Pliers",
+    "category": "pliers_gripping",
+    "aliases": [
+      "Kìm",
+      "Pliers",
+      "pliers",
+      "Plier",
+      "kìm",
+      "kiềm",
+      "kềm"
+    ],
+    "dataset_labels": [
+      "Pliers",
+      "pliers",
+      "Plier"
+    ],
+    "is_mechanical_tool": true
+  },
+  "claw_hammer": {
+    "name": "Búa nhổ đinh",
+    "name_en": "Claw Hammer",
+    "category": "striking_chiseling",
+    "aliases": [
+      "Búa nhổ đinh",
+      "Claw Hammer",
+      "búa nhổ đinh",
+      "búa đóng đinh"
+    ],
+    "dataset_labels": [
+      "Claw Hammer"
+    ],
+    "is_mechanical_tool": true
+  },
+  "hammer_general": {
+    "name": "Búa",
+    "name_en": "Hammer",
+    "category": "striking_chiseling",
+    "aliases": [
+      "Búa",
+      "Hammer",
+      "búa",
+      "búa tay",
+      "búa cơ khí"
+    ],
+    "dataset_labels": [
+      "Hammer"
+    ],
+    "is_mechanical_tool": true
+  },
+  "flathead_screwdriver": {
+    "name": "Tua vít đầu dẹt",
+    "name_en": "Flathead Screwdriver",
+    "category": "screwdriving",
+    "aliases": [
+      "Tua vít đầu dẹt",
+      "Flathead Screwdriver",
+      "tua vít đầu dẹt",
+      "tua vít dẹt",
+      "tô vít dẹt",
+      "vít dẹt"
+    ],
+    "dataset_labels": [
+      "Flathead Screwdriver"
+    ],
+    "is_mechanical_tool": true
+  },
+  "phillips_screwdriver": {
+    "name": "Tua vít đầu chữ thập (Bake)",
+    "name_en": "Phillips Screwdriver",
+    "category": "screwdriving",
+    "aliases": [
+      "Tua vít đầu chữ thập (Bake)",
+      "Phillips Screwdriver",
+      "tua vít bake",
+      "tua vít đầu chữ thập",
+      "tô vít bake",
+      "vít 4 cạnh"
+    ],
+    "dataset_labels": [
+      "Phillips Screwdriver"
+    ],
+    "is_mechanical_tool": true
+  },
+  "screwdriver_general": {
+    "name": "Tua vít",
+    "name_en": "Screwdriver",
+    "category": "screwdriving",
+    "aliases": [
+      "Tua vít",
+      "Screwdriver",
+      "Screw Driver",
+      "tua vít",
+      "tô vít",
+      "tuốc nơ vít"
+    ],
+    "dataset_labels": [
+      "Screwdriver",
+      "Screw Driver"
+    ],
+    "is_mechanical_tool": true
+  },
+  "vernier_calipers": {
+    "name": "Thước cặp (Thước kẹp du xích / điện tử)",
+    "name_en": "Vernier Calipers",
+    "category": "measuring_marking",
+    "aliases": [
+      "Thước cặp (Thước kẹp du xích / điện tử)",
+      "Vernier Calipers",
+      "Calipers",
+      "thước cặp",
+      "thước kẹp",
+      "thước kẹp du xích",
+      "thước cặp điện tử"
+    ],
+    "dataset_labels": [
+      "Vernier Calipers",
+      "Calipers"
+    ],
+    "is_mechanical_tool": true
+  },
+  "tape_measure": {
+    "name": "Thước cuộn",
+    "name_en": "Tape Measure",
+    "category": "measuring_marking",
+    "aliases": [
+      "Thước cuộn",
+      "Tape Measure",
+      "Tape measure",
+      "thước cuộn",
+      "thước rút",
+      "thước dây"
+    ],
+    "dataset_labels": [
+      "Tape Measure",
+      "Tape measure"
+    ],
+    "is_mechanical_tool": true
+  },
+  "steel_ruler": {
+    "name": "Thước thép",
+    "name_en": "Steel Ruler",
+    "category": "measuring_marking",
+    "aliases": [
+      "Thước thép",
+      "Steel Ruler",
+      "thước thép",
+      "thước lá thép",
+      "thước thẳng"
+    ],
+    "dataset_labels": [
+      "Steel Ruler"
+    ],
+    "is_mechanical_tool": true
+  },
+  "voltage_tester": {
+    "name": "Bút thử điện",
+    "name_en": "Voltage Tester",
+    "category": "measuring_marking",
+    "aliases": [
+      "Bút thử điện",
+      "Voltage Tester",
+      "bút thử điện",
+      "vít thử điện"
+    ],
+    "dataset_labels": [
+      "Voltage Tester"
+    ],
+    "is_mechanical_tool": true
+  },
+  "hand_saw": {
+    "name": "Cưa tay",
+    "name_en": "Hand Saw",
+    "category": "cutting_drilling",
+    "aliases": [
+      "Cưa tay",
+      "Hand Saw",
+      "Handsaw",
+      "cưa tay",
+      "cưa gỗ cầm tay"
+    ],
+    "dataset_labels": [
+      "Hand Saw",
+      "Handsaw"
+    ],
+    "is_mechanical_tool": true
+  },
+  "backsaw": {
+    "name": "Cưa lưng (Cưa mộng)",
+    "name_en": "Backsaw",
+    "category": "cutting_drilling",
+    "aliases": [
+      "Cưa lưng (Cưa mộng)",
+      "Backsaw",
+      "cưa lưng",
+      "cưa mộng"
+    ],
+    "dataset_labels": [
+      "Backsaw"
+    ],
+    "is_mechanical_tool": true
+  },
+  "utility_cutter": {
+    "name": "Dao rọc kỹ thuật",
+    "name_en": "Utility Cutter",
+    "category": "cutting_drilling",
+    "aliases": [
+      "Dao rọc kỹ thuật",
+      "Utility Cutter",
+      "Utility knife",
+      "dao rọc kỹ thuật",
+      "dao rọc giấy",
+      "dao trổ"
+    ],
+    "dataset_labels": [
+      "Utility Cutter",
+      "Utility knife"
+    ],
+    "is_mechanical_tool": true
+  },
+  "knife_tool": {
+    "name": "Dao kỹ thuật",
+    "name_en": "Knife",
+    "category": "cutting_drilling",
+    "aliases": [
+      "Dao kỹ thuật",
+      "Knife",
+      "dao kỹ thuật",
+      "dao cơ khí"
+    ],
+    "dataset_labels": [
+      "Knife"
+    ],
+    "is_mechanical_tool": true
+  },
+  "scissors_tool": {
+    "name": "Kéo kỹ thuật",
+    "name_en": "Scissors",
+    "category": "cutting_drilling",
+    "aliases": [
+      "Kéo kỹ thuật",
+      "Scissors",
+      "kéo kỹ thuật",
+      "kéo cắt"
+    ],
+    "dataset_labels": [
+      "Scissors"
+    ],
+    "is_mechanical_tool": true
+  },
+  "drill": {
+    "name": "Máy khoan cầm tay",
+    "name_en": "Drill",
+    "category": "cutting_drilling",
+    "aliases": [
+      "Máy khoan cầm tay",
+      "Drill",
+      "máy khoan",
+      "máy khoan cầm tay",
+      "khoan điện",
+      "khoan pin"
+    ],
+    "dataset_labels": [
+      "Drill"
+    ],
+    "is_mechanical_tool": true
+  },
+  "bolt": {
+    "name": "Bu lông",
+    "name_en": "Bolt",
+    "category": "fasteners_consumables",
+    "aliases": [
+      "Bu lông",
+      "Bolt",
+      "bu lông",
+      "bu-lông",
+      "ốc bu lông"
+    ],
+    "dataset_labels": [
+      "Bolt"
+    ],
+    "is_mechanical_tool": true
+  },
+  "nut": {
+    "name": "Đai ốc (Ê-cu)",
+    "name_en": "Nut",
+    "category": "fasteners_consumables",
+    "aliases": [
+      "Đai ốc (Ê-cu)",
+      "Nut",
+      "đai ốc",
+      "ê-cu",
+      "ê cu"
+    ],
+    "dataset_labels": [
+      "Nut"
+    ],
+    "is_mechanical_tool": true
+  },
+  "screw": {
+    "name": "Vít",
+    "name_en": "Screw",
+    "category": "fasteners_consumables",
+    "aliases": [
+      "Vít",
+      "Screw",
+      "vít",
+      "ốc vít",
+      "đinh vít"
+    ],
+    "dataset_labels": [
+      "Screw"
+    ],
+    "is_mechanical_tool": true
+  },
+  "nail": {
+    "name": "Đinh",
+    "name_en": "Nail",
+    "category": "fasteners_consumables",
+    "aliases": [
+      "Đinh",
+      "Nail",
+      "đinh",
+      "đinh sắt"
+    ],
+    "dataset_labels": [
+      "Nail"
+    ],
+    "is_mechanical_tool": true
+  },
+  "ptfe_tape": {
+    "name": "Băng tan (Cao su non PTFE)",
+    "name_en": "PTFE Thread Seal Tape",
+    "category": "fasteners_consumables",
+    "aliases": [
+      "Băng tan (Cao su non PTFE)",
+      "PTFE Thread Seal Tape",
+      "băng tan",
+      "cao su non",
+      "băng keo lụa",
+      "ptfe"
+    ],
+    "dataset_labels": [
+      "PTFE Thread Seal Tape"
+    ],
+    "is_mechanical_tool": true
+  },
+  "brush_tool": {
+    "name": "Cọ / Bàn chải vệ sinh cơ khí",
+    "name_en": "Brush",
+    "category": "workshop_equipment",
+    "aliases": [
+      "Cọ / Bàn chải vệ sinh cơ khí",
+      "Brush",
+      "cọ vệ sinh",
+      "bàn chải cơ khí",
+      "cọ quét bụi"
+    ],
+    "dataset_labels": [
+      "Brush"
+    ],
+    "is_mechanical_tool": true
+  },
+  "toolbox": {
+    "name": "Hộp đựng dụng cụ",
+    "name_en": "Toolbox",
+    "category": "workshop_equipment",
+    "aliases": [
+      "Hộp đựng dụng cụ",
+      "Toolbox",
+      "hộp đựng dụng cụ",
+      "hộp đồ nghề",
+      "thùng đồ nghề"
+    ],
+    "dataset_labels": [
+      "Toolbox"
+    ],
+    "is_mechanical_tool": true
+  },
+  "rope": {
+    "name": "Dây thừng / Dây cáp",
+    "name_en": "Rope",
+    "category": "workshop_equipment",
+    "aliases": [
+      "Dây thừng / Dây cáp",
+      "Rope",
+      "dây thừng",
+      "dây cáp"
+    ],
+    "dataset_labels": [
+      "Rope"
+    ],
+    "is_mechanical_tool": true
+  },
+  "gun_tool": {
+    "name": "Súng bắn keo / Súng nhiệt / Súng bắn đinh",
+    "name_en": "Gun",
+    "category": "workshop_equipment",
+    "aliases": [
+      "Súng bắn keo / Súng nhiệt / Súng bắn đinh",
+      "Gun",
+      "súng bắn keo",
+      "súng nhiệt",
+      "súng bắn đinh"
+    ],
+    "dataset_labels": [
+      "Gun"
+    ],
+    "is_mechanical_tool": true
+  },
+  "gasoline_can": {
+    "name": "Can nhiên liệu",
+    "name_en": "Gasoline Can",
+    "category": "workshop_equipment",
+    "aliases": [
+      "Can nhiên liệu",
+      "Gasoline Can",
+      "Gasoline can",
+      "Gasoline",
+      "can nhiên liệu",
+      "can xăng",
+      "bình xăng"
+    ],
+    "dataset_labels": [
+      "Gasoline Can",
+      "Gasoline can",
+      "Gasoline"
+    ],
+    "is_mechanical_tool": false
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "dataset_1": {
+    "dataset_name": "dataset_1",
+    "status": "completed",
+    "source_format": "object_detection_coco",
+    "target_size": [
+      224,
+      224
+    ],
+    "color_space": "RGB",
+    "random_seed": 42,
+    "split_ratios_config": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "split_note": "Chia stratified theo ảnh nguồn tỷ lệ 70% Train / 15% Validation / 15% Test.",
+    "unique_source_images": 4592,
+    "total_processed_samples": 5173,
+    "invalid_removed_count": 93,
+    "duplicates_removed_count": 0,
+    "num_classes": 24,
+    "split_totals": {
+      "train": 3642,
+      "val": 771,
+      "test": 760
+    },
+    "split_class_counts": {
+      "train": {
+        "Adjustable Wrench": 153,
+        "Allen Key": 157,
+        "Allen Key Set": 153,
+        "Bolt": 154,
+        "Brush": 153,
+        "Claw Hammer": 155,
+        "Cutting Pliers": 152,
+        "Flathead Screwdriver": 152,
+        "Hand Saw": 152,
+        "Knife": 153,
+        "Nail": 135,
+        "Needle-Nose Pliers": 154,
+        "Non Adjustable Wrench": 146,
+        "Nut": 150,
+        "PTFE Thread Seal Tape": 154,
+        "Phillips Screwdriver": 155,
+        "Regular Pliers": 155,
+        "Scissors": 153,
+        "Screw": 135,
+        "Steel Ruler": 154,
+        "Tape Measure": 154,
+        "Utility Cutter": 156,
+        "Vernier Calipers": 154,
+        "Voltage Tester": 153
+      },
+      "val": {
+        "Adjustable Wrench": 33,
+        "Allen Key": 32,
+        "Allen Key Set": 32,
+        "Bolt": 29,
+        "Brush": 35,
+        "Claw Hammer": 31,
+        "Cutting Pliers": 33,
+        "Flathead Screwdriver": 35,
+        "Hand Saw": 34,
+        "Knife": 33,
+        "Nail": 27,
+        "Needle-Nose Pliers": 31,
+        "Non Adjustable Wrench": 34,
+        "Nut": 28,
+        "PTFE Thread Seal Tape": 33,
+        "Phillips Screwdriver": 32,
+        "Regular Pliers": 31,
+        "Scissors": 33,
+        "Screw": 30,
+        "Steel Ruler": 33,
+        "Tape Measure": 32,
+        "Utility Cutter": 34,
+        "Vernier Calipers": 33,
+        "Voltage Tester": 33
+      },
+      "test": {
+        "Adjustable Wrench": 29,
+        "Allen Key": 31,
+        "Allen Key Set": 32,
+        "Bolt": 35,
+        "Brush": 30,
+        "Claw Hammer": 31,
+        "Cutting Pliers": 32,
+        "Flathead Screwdriver": 31,
+        "Hand Saw": 32,
+        "Knife": 33,
+        "Nail": 30,
+        "Needle-Nose Pliers": 34,
+        "Non Adjustable Wrench": 31,
+        "Nut": 33,
+        "PTFE Thread Seal Tape": 33,
+        "Phillips Screwdriver": 33,
+        "Regular Pliers": 31,
+        "Scissors": 31,
+        "Screw": 30,
+        "Steel Ruler": 32,
+        "Tape Measure": 33,
+        "Utility Cutter": 29,
+        "Vernier Calipers": 33,
+        "Voltage Tester": 31
+      }
+    },
+    "class_mapping_path": "C:\\DoAn2_CHATBOT\\models\\dataset_1\\class_mapping.json",
+    "manifest_path": "C:\\DoAn2_CHATBOT\\data\\splits\\dataset_1\\split_manifest.csv",
+    "charts": {
+      "class_distribution": "C:\\DoAn2_CHATBOT\\results\\charts\\dataset_1_class_distribution.png",
+      "split_distribution": "C:\\DoAn2_CHATBOT\\results\\charts\\dataset_1_split_distribution.png"
+    }
+  },
+  "dataset_2": {
+    "dataset_name": "dataset_2",
+    "status": "completed",
+    "source_format": "image_classification_folders",
+    "target_size": [
+      224,
+      224
+    ],
+    "color_space": "RGB",
+    "random_seed": 42,
+    "split_ratios_config": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "split_note": "Chia stratified theo ảnh nguồn tỷ lệ 70% Train / 15% Validation / 15% Test.",
+    "unique_source_images": 7371,
+    "total_processed_samples": 7371,
+    "invalid_removed_count": 0,
+    "duplicates_removed_count": 156,
+    "num_classes": 8,
+    "split_totals": {
+      "train": 5157,
+      "val": 1107,
+      "test": 1107
+    },
+    "split_class_counts": {
+      "train": {
+        "Gasoline Can": 172,
+        "Hammer": 1262,
+        "Pebbels": 432,
+        "Rope": 230,
+        "Screw Driver": 1315,
+        "Toolbox": 337,
+        "Wrench": 1132,
+        "pliers": 277
+      },
+      "val": {
+        "Gasoline Can": 37,
+        "Hammer": 271,
+        "Pebbels": 92,
+        "Rope": 50,
+        "Screw Driver": 282,
+        "Toolbox": 72,
+        "Wrench": 243,
+        "pliers": 60
+      },
+      "test": {
+        "Gasoline Can": 37,
+        "Hammer": 271,
+        "Pebbels": 92,
+        "Rope": 50,
+        "Screw Driver": 282,
+        "Toolbox": 72,
+        "Wrench": 243,
+        "pliers": 60
+      }
+    },
+    "class_mapping_path": "C:\\DoAn2_CHATBOT\\models\\dataset_2\\class_mapping.json",
+    "manifest_path": "C:\\DoAn2_CHATBOT\\data\\splits\\dataset_2\\split_manifest.csv",
+    "charts": {
+      "class_distribution": "C:\\DoAn2_CHATBOT\\results\\charts\\dataset_2_class_distribution.png",
+      "split_distribution": "C:\\DoAn2_CHATBOT\\results\\charts\\dataset_2_split_distribution.png"
+    }
+  },
+  "dataset_3": {
+    "dataset_name": "dataset_3",
+    "status": "completed",
+    "source_format": "object_detection_parquet",
+    "target_size": [
+      224,
+      224
+    ],
+    "color_space": "RGB",
+    "random_seed": 42,
+    "split_ratios_config": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "split_note": "Chia stratified theo ảnh nguồn tỷ lệ 70% Train / 15% Validation / 15% Test. Một số lớp có ít ảnh gốc (<7) được ưu tiên đảm bảo tối thiểu mẫu cho train/val/test: Drill (n=6) (Đã loại bỏ nhãn không phải dụng cụ 'Hand' và chia theo ảnh gốc trước khi crop).",
+    "unique_source_images": 7423,
+    "total_processed_samples": 25438,
+    "invalid_removed_count": 2487,
+    "duplicates_removed_count": 3,
+    "num_classes": 16,
+    "split_totals": {
+      "train": 17797,
+      "val": 3829,
+      "test": 3812
+    },
+    "split_class_counts": {
+      "train": {
+        "Adjustable spanner": 2404,
+        "Backsaw": 149,
+        "Calipers": 340,
+        "Cutting pliers": 501,
+        "Drill": 105,
+        "Gas wrench": 845,
+        "Gun": 39,
+        "Hammer": 2398,
+        "Handsaw": 105,
+        "Needle-nose pliers": 1035,
+        "Pliers": 947,
+        "Ratchet": 872,
+        "Screwdriver": 4817,
+        "Tape measure": 392,
+        "Utility knife": 344,
+        "Wrench": 2504
+      },
+      "val": {
+        "Adjustable spanner": 521,
+        "Backsaw": 32,
+        "Calipers": 70,
+        "Cutting pliers": 98,
+        "Drill": 25,
+        "Gas wrench": 168,
+        "Gun": 10,
+        "Hammer": 532,
+        "Handsaw": 26,
+        "Needle-nose pliers": 192,
+        "Pliers": 195,
+        "Ratchet": 219,
+        "Screwdriver": 1063,
+        "Tape measure": 76,
+        "Utility knife": 64,
+        "Wrench": 538
+      },
+      "test": {
+        "Adjustable spanner": 502,
+        "Backsaw": 30,
+        "Calipers": 73,
+        "Cutting pliers": 105,
+        "Drill": 35,
+        "Gas wrench": 170,
+        "Gun": 16,
+        "Hammer": 520,
+        "Handsaw": 26,
+        "Needle-nose pliers": 232,
+        "Pliers": 208,
+        "Ratchet": 198,
+        "Screwdriver": 1002,
+        "Tape measure": 94,
+        "Utility knife": 77,
+        "Wrench": 524
+      }
+    },
+    "class_mapping_path": "C:\\DoAn2_CHATBOT\\models\\dataset_3\\class_mapping.json",
+    "manifest_path": "C:\\DoAn2_CHATBOT\\data\\splits\\dataset_3\\split_manifest.csv",
+    "charts": {
+      "class_distribution": "C:\\DoAn2_CHATBOT\\results\\charts\\dataset_3_class_distribution.png",
+      "split_distribution": "C:\\DoAn2_CHATBOT\\results\\charts\\dataset_3_split_distribution.png"
+    }
+  }
+}

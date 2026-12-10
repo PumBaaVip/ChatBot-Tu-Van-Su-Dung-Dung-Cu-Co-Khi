@@ -1,0 +1,151 @@
+text,intent
+"Cờ lê dùng để làm gì?",cong_dung
+"Công dụng của mỏ lết là gì?",cong_dung
+"Búa nhổ đinh có tác dụng gì?",cong_dung
+"Kìm cắt được dùng vào việc gì?",cong_dung
+"Thước cặp có chức năng gì?",cong_dung
+"Máy khoan cầm tay dùng cho việc nào?",cong_dung
+"Cho biết công dụng của tua vít bake",cong_dung
+"Vai trò của tay vặn cóc trong cơ khí là gì?",cong_dung
+"Mục đích sử dụng của lục giác là gì?",cong_dung
+"Người ta dùng băng tan PTFE để làm gì?",cong_dung
+"Bút thử điện giúp thực hiện công việc nào?",cong_dung
+"Kể tên ứng dụng của cưa lưng",cong_dung
+"Thước cuộn hữu ích cho những việc gì?",cong_dung
+"Công dụng chính của kìm mỏ nhọn là gì?",cong_dung
+"Cờ lê ống có tác dụng như thế nào?",cong_dung
+"Dao rọc kỹ thuật dùng để cắt gì?",cong_dung
+"Hộp đựng dụng cụ dùng làm gì?",cong_dung
+"Bu lông và đai ốc dùng để làm gì?",cong_dung
+"Tác dụng của tua vít đầu dẹt là gì?",cong_dung
+"Thước thép dùng để đo gì?",cong_dung
+"Cọ vệ sinh cơ khí dùng cho việc gì?",cong_dung
+"Dụng cụ này dùng để làm gì?",cong_dung
+"Công dụng chính của món đồ này là gì?",cong_dung
+"Nó có tác dụng gì trong sửa chữa?",cong_dung
+"Cho mình hỏi chức năng của cái này",cong_dung
+"Súng bắn đinh hay súng nhiệt dùng vào việc gì?",cong_dung
+"Kéo kỹ thuật có công dụng gì?",cong_dung
+"Dây thừng dùng để làm gì trong xưởng?",cong_dung
+"Lục giác bộ dùng làm gì?",cong_dung
+"Cờ lê cố định có chức năng gì?",cong_dung
+"Chọn cờ lê như thế nào cho phù hợp?",cach_chon
+"Nên chọn loại búa nào cho công việc?",cach_chon
+"Chọn kìm dựa vào tiêu chí nào?",cach_chon
+"Chọn cỡ mỏ lết ra sao?",cach_chon
+"Nên mua tua vít loại nào để không tòe ốc?",cach_chon
+"Làm sao chọn thước cặp phù hợp?",cach_chon
+"Tiêu chí chọn máy khoan cầm tay là gì?",cach_chon
+"Tư vấn lựa chọn một chiếc cưa tay",cach_chon
+"Chọn lục giác đúng kích thước thế nào?",cach_chon
+"Khi cần tháo ốc rỉ sét nên chọn cờ lê hay mỏ lết?",cach_chon
+"Loại kìm nào phù hợp để giữ linh kiện nhỏ?",cach_chon
+"Khi mua tua vít nên chọn chuẩn PH hay PZ?",cach_chon
+"Nên chọn thước cuộn dài bao nhiêu?",cach_chon
+"Cách lựa chọn dao rọc kỹ thuật tốt nhất?",cach_chon
+"Cần cân nhắc gì khi chọn mua cờ lê vòng?",cach_chon
+"Chọn dụng cụ này theo tiêu chí nào?",cach_chon
+"Nên chọn loại nào tốt hơn?",cach_chon
+"Tư vấn giúp mình cách chọn món này",cach_chon
+"Phân biệt và lựa chọn giữa kìm bằng và kìm cắt?",cach_chon
+"Nên mua mũi vít cỡ nào cho ốc máy?",cach_chon
+"Tiêu chí lựa chọn hộp đồ nghề là gì?",cach_chon
+"Chọn cưa mộng hay cưa tay thông thường?",cach_chon
+"Nên chọn bút thử điện loại nào?",cach_chon
+"Chọn cỡ bu lông và đai ốc ra sao?",cach_chon
+"Cách chọn dây cáp chịu lực trong xưởng?",cach_chon
+"Tiêu chí chọn mua cọ vệ sinh cơ khí?",cach_chon
+"Chọn tay vặn cóc cỡ đầu khẩu nào?",cach_chon
+"Nên chọn thước thép hay thước cuộn để đo phẳng?",cach_chon
+"Làm thế nào chọn đúng dụng cụ cắt gọt?",cach_chon
+"Cờ lê ống nên chọn kích thước ngàm nào?",cach_chon
+"Cách sử dụng mỏ lết đúng kỹ thuật?",huong_dan
+"Hướng dẫn dùng thước cặp để đo đường kính ngoài?",huong_dan
+"Dùng máy khoan cầm tay sao cho chuẩn?",huong_dan
+"Cách thao tác với tua vít tránh bị trượt mũi?",huong_dan
+"Hướng dẫn sử dụng tay vặn cóc đảo chiều?",huong_dan
+"Mỏ lết đặt chiều kéo như thế nào?",huong_dan
+"Cách quấn băng tan PTFE đúng chiều ren?",huong_dan
+"Hướng dẫn đóng đinh bằng búa nhổ đinh?",huong_dan
+"Cách dùng lục giác vặn bu lông đầu chìm?",huong_dan
+"Sử dụng kìm cắt dây điện như thế nào?",huong_dan
+"Cách cầm dao rọc giấy kỹ thuật khi cắt?",huong_dan
+"Hướng dẫn sử dụng bút thử điện kiểm tra nguồn?",huong_dan
+"Cách đo vật bằng thước cuộn chính xác?",huong_dan
+"Làm sao thao tác cờ lê cố định đúng lực?",huong_dan
+"Hướng dẫn cưa gỗ hoặc nhựa bằng cưa lưng?",huong_dan
+"Dụng cụ này sử dụng thế nào cho đúng?",huong_dan
+"Cách dùng cái này ra sao?",huong_dan
+"Hướng dẫn từng bước thao tác với nó",huong_dan
+"Mình mới dùng món này thì thao tác sao?",huong_dan
+"Cách siết bu lông và đai ốc cho chặt?",huong_dan
+"Dùng kìm mỏ nhọn gắp linh kiện thế nào?",huong_dan
+"Cách đọc số đo trên thước thép?",huong_dan
+"Thao tác đúng khi dùng súng bắn keo là gì?",huong_dan
+"Cách sử dụng cờ lê ống kẹp đường ống?",huong_dan
+"Hướng dẫn dùng kéo cắt tôn mỏng kỹ thuật?",huong_dan
+"Cách sử dụng kìm bằng kẹp giữ chi tiết?",huong_dan
+"Dùng bộ lục giác chữ L tăng lực ra sao?",huong_dan
+"Cách vệ sinh chi tiết máy bằng cọ cơ khí?",huong_dan
+"Cách sử dụng bình chứa nhiên liệu trong xưởng?",huong_dan
+"Hướng dẫn dùng cưa tay để đường cắt thẳng?",huong_dan
+"Cách bảo quản thước cặp sau khi đo?",bao_quan
+"Bảo quản cờ lê và mỏ lết sao cho không bị rỉ sét?",bao_quan
+"Sau khi dùng máy khoan cần vệ sinh và cất giữ thế nào?",bao_quan
+"Cách bảo quản các loại kìm và dao cắt?",bao_quan
+"Làm sao giữ tua vít luôn bền đầu mũi?",bao_quan
+"Cách bảo quản búa và tay cầm gỗ hoặc nhựa?",bao_quan
+"Hộp đựng dụng cụ cần sắp xếp và bảo quản ra sao?",bao_quan
+"Cách chống rỉ sét cho lục giác và tay vặn cóc?",bao_quan
+"Bảo quản cưa tay và lưỡi cưa như thế nào?",bao_quan
+"Thước cuộn sau khi dùng xong bảo quản thế nào?",bao_quan
+"Cách vệ sinh và cất giữ dao rọc kỹ thuật?",bao_quan
+"Bút thử điện cần bảo quản ở môi trường nào?",bao_quan
+"Cách bảo quản bu lông đai ốc tránh oxy hóa?",bao_quan
+"Bảo quản băng tan PTFE để không bị khô bụi?",bao_quan
+"Cách giữ gìn kéo kỹ thuật luôn sắc bén?",bao_quan
+"Bảo quản dụng cụ này như thế nào?",bao_quan
+"Cất giữ món này thế nào để không hỏng?",bao_quan
+"Sau khi dùng xong cần vệ sinh nó ra sao?",bao_quan
+"Cách bảo dưỡng định kỳ cho dụng cụ này?",bao_quan
+"Làm sao để nó không bị gỉ sau khi làm việc?",bao_quan
+"Bảo quản cọ vệ sinh sau khi chùi dầu mỡ?",bao_quan
+"Cách cất giữ dây thừng tránh mục và ẩm?",bao_quan
+"Bảo quản thước thép để không bị cong vênh?",bao_quan
+"Cách bảo quản súng bắn keo sau khi tắt nguồn?",bao_quan
+"Lưu trữ cờ lê ống thế nào cho sạch răng kẹp?",bao_quan
+"Cách bảo quản can nhiên liệu an toàn tránh bay hơi?",bao_quan
+"Mỏ lết cần tra dầu ở bộ phận nào khi bảo quản?",bao_quan
+"Cất giữ đinh và vít thế nào để không lẫn cỡ?",bao_quan
+"Làm thế nào vệ sinh răng khớp kìm sau ca làm?",bao_quan
+"Cách bảo dưỡng bánh cóc tay vặn tự động?",bao_quan
+"Dùng búa cần lưu ý an toàn gì để tránh chấn thương?",an_toan
+"An toàn lao động khi sử dụng máy khoan cầm tay?",an_toan
+"Khi dùng mỏ lết có những nguy hiểm và cảnh báo nào?",an_toan
+"Cần đeo đồ bảo hộ PPE gì khi thao tác với kìm cắt?",an_toan
+"Trước khi dùng cờ lê cần kiểm tra rủi ro gì?",an_toan
+"Tua vít bị toét đầu hoặc hở cách điện có nguy hiểm không?",an_toan
+"Lưu ý an toàn khi dùng dao rọc kỹ thuật?",an_toan
+"Cảnh báo khi sử dụng tay vặn cóc với ốc rỉ sét?",an_toan
+"Khi dùng cưa tay cần trang bị bảo hộ gì?",an_toan
+"Những lỗi thường gặp và rủi ro khi dùng lục giác?",an_toan
+"Cảnh báo an toàn với bút thử điện khi kiểm tra mạch?",an_toan
+"Cần chú ý gì để không làm hỏng thước cặp khi thao tác?",an_toan
+"Dụng cụ này có rủi ro và cảnh báo an toàn nào?",an_toan
+"Dùng cái này cần đeo đồ bảo hộ gì?",an_toan
+"Lưu ý an toàn bắt buộc khi dùng món này là gì?",an_toan
+"Có lỗi nào cần tránh khi sử dụng nó không?",an_toan
+"Rủi ro thường gặp khi thao tác sai với dụng cụ này?",an_toan
+"An toàn khi kẹp ống bằng cờ lê van gas?",an_toan
+"Cảnh báo cháy nổ đối với can nhiên liệu trong xưởng?",an_toan
+"Lưu ý an toàn khi sử dụng súng nhiệt hoặc súng bắn đinh?",an_toan
+"Khi đóng đinh bằng búa có nên đeo kính bảo hộ không?",an_toan
+"Rủi ro trượt tay khi đẩy cờ lê thay vì kéo?",an_toan
+"Không được làm gì khi sử dụng tua vít dẹt?",an_toan
+"An toàn khi kéo thả thước cuộn thép tốc độ cao?",an_toan
+"Những lưu ý an toàn khi nâng buộc bằng dây cáp?",an_toan
+"Dùng kéo kỹ thuật cần tránh thao tác nguy hiểm nào?",an_toan
+"Kiểm tra khuyết tật đầu búa lỏng trước khi gõ?",an_toan
+"Cần tránh lỗi gì khi siết bu lông và đai ốc?",an_toan
+"Cảnh báo tai nạn khi dùng kìm búa thay thế sai mục đích?",an_toan
+"Quy tắc an toàn chung cho dao kỹ thuật và dụng cụ sắc?",an_toan
